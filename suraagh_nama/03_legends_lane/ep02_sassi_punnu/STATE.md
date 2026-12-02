@@ -13,8 +13,8 @@
 BUILD_SPEC.md (26 scenes), IMAGE_GEN_GUIDE_EP2.md (P01-P18), VO_ELEVENLABS.md (22 parts), VO_SCRIPT.md, RESEARCH.md, SOURCES.md, STORY_MAP.md.
 
 ## Open
-- City spelling: بھنبھور vs بمبور (currently بھنبھور).
-- MOTION_SPEC.md (per-scene A/B/C tags) not yet written.
+- City spelling: بھنبھور (DECIDED, final).
+- MOTION_SPEC.md written; local session executes it.
 - Packaging (title, thumbnail, description, tags) not yet drafted.
 
 ## Next
