@@ -41,3 +41,41 @@ Public-domain, showable on screen. OCR is noisy: check against page images befor
 - Burnes' Tatta chapter (probably Narrative of a voyage, vol. 3 / Sind account) and page-image checks of Hamilton's "80000" and Cousens' quote.
 - Kennedy's original (likely Notes on Sindh / Bombay Transactions, 19th c.) and the source of 125,000 / 500,000.
 - Evidence tying decline to Indus shift, silting, Karachi; Jama Masjid 1391 date; hill habitation.
+
+## Round 3 (decline and counts)
+Method: archive.org OCR keyword search, passages read (OCR noisy; verify on page image before on-screen quotes). W = /tmp work copies, not kept.
+New sources: P5 Pottinger, Travels in Beloochistan and Sinde (1816) archive.org/details/travelsinbelooc00pottgoog (Tattah chapter, pp.~351-353 READ PASSAGE); P6 Postans, Personal Observations on Sindh (1843) archive.org/details/personalobserva00postgoog (READ PASSAGES); P7 Haig, Indus Delta Country (1894) archive.org/details/indusdeltacount00haiggoog (Nadir passage READ; Tatta only 6 hits, no decline passage); P8 ICOMOS 1981 evaluation via Wayback of whc.unesco.org/archive/advisory_body_evaluation/143.pdf (OCR scan, READ PASSAGES); P9 UNESCO list/143 text via Wayback (READ PASSAGE).
+
+### Decline causes
+- CLAIM (Postans 1843, P6): Tattah "once the capital of the Delta... glory has completely departed"; formerly "3000 looms"; population "estimated at 80,000; now... not a tenth". Eyewitness c.1839-41.
+- CLAIM (Postans, P6): Karachi is the port used "in supersession to a certain extent of Dharajah or Laribunder, on a western branch of the Delta, now no longer available". Dharajah was "port of Tattah during its palmy days"; "the river has much deserted this arm, and the port has lost its value". Best primary on river-shift -> port loss -> Karachi. Postans also: delta mouths change "in a very few years".
+- CLAIM (Pottinger 1816, P5, visit c.1810): wealth "gradually declined" since Sind became tributary to the Mughal empire (relative, not sudden). Aqueduct choked, canals neglected, bazaar "deplorable"; population "overrated at twenty thousand"; revenue under one lakh rupees. Gives a gradual-neglect picture, not one event.
+- CLAIM (Hughes 1876, P4, lines read): Tatta "once renowned" for manufacture, "little made" now; Dr Winchester 1839 praised lungis, valued by Talpur Mirs. East India Co. factory only opened at Tatta 1758 under Ghulam Shah Kalhora, Tatta then "specially noted" for silk trade (CLAIM). So Tatta was still commercial in the Kalhora era.
+- CLAIM (web summary, Univ. Bonn article via search snippet, SNIPPET ONLY): Indus shifted east below Hala 1758/59, delta channels kept changing, hurting port towns. Wikipedia Thatta (SNIPPET ONLY): Indus silted in later 1600s, ending seaport role. Wikipedia Lahari Bandar: main Sind port c.1300s-late 1600s (SNIPPET ONLY). Dates differ: DEBATED (late 1600s vs 1758/59). Shah Bandar decline 1819 (Wikipedia, SNIPPET ONLY).
+- Nadir Shah 1739: FACT-level correction. Hughes (P4) = annexation only; Haig (P7): Nur Muhammad Kalhora, after opposing Nadir, was captured, treasure "unearthed and made over" to Nadir; Sind ceded west of Indus, tribute to Durrani. Postans (P6): Nadir's "passage through Sindh in A.D. 1740 left behind him many Persians" who settled. Nobody read says Nadir sacked or depopulated Thatta. Pottinger even says Thatta had 40,000 weavers "so recently as" Nadir's visit. Verdict: "Nadir destroyed Thatta" is UNSUPPORTED; he is an indirect cause at most (tribute, loss of Mughal link).
+- Dates conflict: Hughes 1739 cession; Postans 1740 passage; Pottinger footnote "1742". DEBATED; Haig has Nadir at Larkana 1 Feb 1740.
+- Kalhora/Talpur: no read source blames them for Thatta's fall. UNVERIFIED.
+- Best-supported chain (CLAIM, Postans + Pottinger, 2 independent period writers): long gradual loss of Mughal-era patronage and canal upkeep + Indus leaving the western delta arm that served Lahri Bandar (port of Tatta) + trade moving to Karachi by 1840. Plague (Hamilton) is one shock, not the whole story. Lambrick, Holmes, Flam, Burton, Eastwick: not obtained (Burton OCR had no Tatta hits).
+
+### Plague year
+- CLAIM (Hamilton via Pottinger P5 fn): Hamilton "visited Tattah in 1699"; failure of rain -> "dreadful plague"; "above eighty thousand people died" of those making cotton and silk; citadel held 50,000. Pottinger quotes extracts sent by a friend, not the book. Hamilton gives NO outbreak date, only visit year 1699. Outbreak year: UNVERIFIED (likely before 1699; do not state 1699-1701). Hughes: no plague date found in lines read.
+- Script wording: "when Hamilton came in 1699, the city was still recovering from a plague that followed years without rain."
+
+### Weavers, colleges, looms
+- 40,000 weavers: ORIGIN FOUND. It is NOT in Hamilton. CLAIM (Pottinger, P5): "it is said there were forty thousand weavers of calico and loongees" at Nadir Shah's visit, plus 20,000 other artisans and 60,000 bankers/shopkeepers; Pottinger flags it "a native calculation", possibly exaggerated. Label DEBATED/native tradition. Attribute to Pottinger, not Hamilton.
+- 3000 looms: Postans 1843 (CLAIM). 2000 looms (earlier snippet): UNVERIFIED.
+- 400 colleges: NOT FOUND in Pottinger, Postans (colleges mentioned only for Sukkur/Rohri), Hughes lines read. UNVERIFIED; do not use.
+
+### Jama Masjid date
+- FACT-ish (CLAIM, ICOMOS 1981 P8 OCR): Jami Masjid is Shah Jahan's mosque, "Shah Jahan (1644-1647)". Cousens 1929 (P3) describes it as "great massive Jami' Masjid... deserted and neglected", with the lily tile panel; read no date and no 1391. So 1391 is UNVERIFIED and probably wrong: the 1391 date likely belongs to Tamachi-era tradition, not the mosque. Use 1644-47.
+
+### Grave counts
+- FOUND: UNESCO list text (P9, CLAIM): "an enormous cemetery possessing half a million tombs and graves in an area of about 10 km2", plateau 6.5 km long. So 500,000 is UNESCO's official wording; no method given. ICOMOS 1981 evaluation (P8) read: gives NO count (grep tombs/graves/million empty), only 12 km extent and the Jami Masjid note. Nomination dossier: COULD NOT ACCESS.
+- Kennedy's "million" is repeated in Hughes 1876 (P4) with the same words ("six square miles... not less than a million of tombs"); Hughes names only "Kennedy". Origin of 125,000: UNVERIFIED (Dawn uncited; METU thesis calls it "slightly exaggerated" per search summary, SNIPPET ONLY). Dani 1982, Heritage Foundation 2011: COULD NOT ACCESS. whc.unesco.org/document/* gave 403; Wayback copies of 224136 and 216194 turned out to be 2012-era mission/state-of-conservation docs, no count found in grep.
+- Wording stays: "a 19th-century writer guessed a million; UNESCO says half a million; no count exists."
+
+### Makli hill inhabited
+- No new named source. Hughes: Samui/Sammanagar ~3 miles NW of Tatta (P4). Khanqah/gardens/lakes: UNVERIFIED beyond Dawn summary.
+
+### Remaining gaps
+Lambrick/Holmes/Flam/Eastwick/Burton text; Hamilton's own plague passage date; Kennedy's full citation; Dani 1982; Heritage Foundation 2011; nomination dossier; page-image check of Pottinger's 40,000 and Postans' 80,000.
