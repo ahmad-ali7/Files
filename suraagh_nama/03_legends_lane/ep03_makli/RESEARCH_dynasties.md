@@ -1,47 +1,48 @@
-# Makli dynasties: how/when/why they took power (research notes)
+# Makli dynasties: how/when/why they took power (research notes, pass 2)
 
-IMPORTANT CAVEAT: Primary texts (Masumi, Tahiri, Tuhfat-ul-Kiram, Elliot & Dowson, Cousens, Iranica, EI) were NOT opened by me. archive.org / jatland returned only search snippets or HTTP 403. Everything below is relayed via Wikipedia articles (leads only) that cite those works. Nothing is "FACT" in the strict 2-independent-primary sense; labels reflect what I could actually check.
-Labels: FACT = 2+ sources I saw agree; CLAIM = 1 source; DEBATED = conflict; UNVERIFIED.
+Method: downloaded OCR full text from archive.org and grepped it; read only matching passages. OCR is noisy, page numbers below are printed page where I could see it, else OCR line (L) in my local copy. Labels now reflect what I READ:
+PRIMARY-READ = in a translated primary text I read; TWO-READ = 2+ of my read texts agree; DEBATED = read texts disagree; CLAIM = one read text; WIKI-ONLY = only Wikipedia (not re-checked).
+ED1 = Elliot & Dowson vol.1 (1867), https://archive.org/details/historyofindiaas01elli (full OCR READ PART: Ma'sumi extract, Tuhfat-ul-Kiram, Tahiri, Tarkhan-nama sections).
+COU = Cousens, Antiquities of Sind (1929), https://archive.org/details/the-antiquities-of-sind (history outline pp.31-38 READ PART).
+HUG = Hughes, Gazetteer of the Province of Sind, 2nd ed. 1876, https://archive.org/details/dli.ernet.1326 (history, pp.~29-31 READ PART).
 
+## Transitions
 | Dynasty | When | Came from | Removed whom | How | Why | Label | Sources |
 |---|---|---|---|---|---|---|---|
-| Samma | 1351 (Jam Unar; some say 1335 = start of Samma power/Unar as Malik of Sehwan c.1333) | Local Sindhi (Samma tribe, Sehwan/Thatta) | Last Soomra, Hamir (Soomra/Hamir ruler) | War, exploiting Soomra-Delhi (Tughluq) friction; Unar elected jointly by Samma and Soomra chiefs after Muhammad bin Tughluq died (1351) | Soomra weakness; Delhi's withdrawal after Tughluq's death | DEBATED (date 1335 vs 1351) | S3, S4 |
-| Samma, Jam Nizamuddin II (Nando) | 28 Dec 1461 - 1508 (death year 1509 in some) | Samma | none (succeeded father Jam Sanjar) | Succession | -- | CLAIM for dates (Panhwar 1983, Baloch 2006 via S4). Died 1508 at Samanagar, tomb on Makli (completed c.1510, dome never built: Cousens via S4, S7) | S4, S7 |
-| Nando's succession crisis | 1508/09 onward | -- | -- | Son Jam Feroz II, about 5 years old; Nando named Darya Khan regent (Masumi via S4). Queen Madina Machhani politically active about a decade. Resentment of Darya Khan's power led to invitation/invasion below | Boy-king, powerful regent, court factions | CLAIM (S4 does not itself say "crisis"; I infer from regent + factions) | S4, S5 |
-| Arghun | Battle of Samanagar/Thatta 21 Dec 1520 (some say 1521 for sack; Feroz surrender early 1521) | Turco-Mongol nobles, ex-Kandahar, expelled by Babur | Jam Feroz (Samma); Darya Khan killed | War: Shah Beg beat Samma army; Feroz fled to Pir Ar, surrendered with family; Thatta plundered ten days till Qazi Qadan stopped it. Feroz kept Lakki-Samanagar, paid half revenue, coin/khutba in Shah Beg's name. Bukkur and Sehwan annexed | Shah Beg lost Kandahar to Babur, needed a base. Causes of invitation DEBATED: Masumi = Feroz hired Mongols over Darya Khan loyalty, Mir Kasim urged Shah Beg; Tahiri = courtiers/Madina Machhani invited Shah Beg | FACT for 1520 conquest, Feroz removed as sovereign (S1, S5, S8). Darya Khan death manner DEBATED (arrow in throat per Tahiri; captured and killed per Masumi) | S1, S5, S8 |
-| Arghun, Samma final end | Shah Beg d. 1524 (S8); Feroz later fled to Gujarat. Final Samma end 1520/21/24 depending on source | -- | Feroz | Complete removal after Feroz's rebellion/flight (one source: Sept 1524) | -- | DEBATED | S3, S8 |
-| Tarkhan | 1554-55 (Isa Tarkhan reign 1554/5-1567) | Senior kin-branch of Arghuns | Shah Husayn Arghun (set aside; d. childless 1556 per S8; his reign 1524-1554/55) | Civil war/coup of nobles led by Mirza Isa; nobles "elected" him (1554). Isa later shared Sind with Sultan Mahmud Koka, kept lower Sind from Thatta | Husayn aged, relied on slaves; noble faction revolt | CLAIM/DEBATED: Wikipedia says "war" in Tarkhan article, "election" in Arghun article | S2, S8, S6 |
-| Portuguese sack of Thatta | 1555 | Portuguese from Bassein, Pedro Barreto Rolim, ~700 men | -- | Isa had asked for help in the civil war, but had already won. Governor refused to pay; Portuguese sacked city, killed several thousand | Unpaid fee/anger | CLAIM (one Wikipedia page, S2; Davies/EI not seen). 1555 plausible; kill count UNVERIFIED | S2 |
-| Mughal (upper Sind) | 1573 | Akbar | Tarkhan Muhammad Baqi (r. 1567-85, suicide 1585) lost upper Sind | Annexation | Mughal expansion | CLAIM (Davies p.628 via S2) | S2 |
-| Mughal (lower Sind) | War 1586-92/3; Akbar sends Khan-i-Khanan 1591; Jani Beg gave up c. 28 Mar 1593 (some say 1 Nov 1592) | Akbar's army | Mirza Jani Beg Tarkhan | 1586 Sadiq Khan besieged, Jani's river fleet beat him, settlement; 1591 renewed campaign; ~2 years defence, lost father Paynda and son Abul Fath; then submitted | Mughal imperial expansion; Jani resisted | DEBATED (1591/1592/1593) but outcome FACT (S2, S6, S3) | S2, S6, S3 |
-| Jani Beg after | 1594 reappointed Thatta governor; mansab 5000; d. 1 Feb 1601 Burhanpur | -- | -- | -- | Public unrest; Akbar cooled after "Asir" boast | CLAIM (S6; Lari 1994, Masumi cited) | S6 |
-| End of Mughal rule | 1736/37/1739 | Nadir Shah / Kalhora chief Nur Muhammad | Mughal governors | Handover after Karnal (1739); Nadir Shah entrusted Thatta to Kalhora Nur Muhammad, who paid tribute and ruled from Khudabad | Mughal collapse; Nadir's invasion | DEBATED (Kalhora autonomy 1736/37 vs 1739 cession) | S9 |
+| Samma | 1351 | Local Rajput-descent tribe (Cutch origin) | The Sumras | Sammas "clearing out the Sumras" set up Unar as Jam; Unar then took Sehwan from Delhi's governor Malak Ratan | Sumra decline, Delhi weakness; Ma'sumi frames Samma as Sumra subjects who rose | TWO-READ for 1351 (COU p.31 "A.D. 1351"; HUG "a.d. 1351 to 1521"). Tahiri (ED1) instead dates Samma rule from 843 H (1439), editors call text inconsistent, DEBATED. 1335 not found in any text I read (appears only on Wikipedia) | COU, HUG, ED1 |
+| Samma, Jam Nizamuddin II (Nando) | Succeeded 25 Rabi I 866 H = Dec 1461 (Ma'sumi); reigned 48 years (Ma'sumi) | Samma, son of Babinah | none; "all men agreed in his elevation" | Elected by the tribe after Sanjar | -- | PRIMARY-READ (ED1, Ma'sumi extract, "reigned supreme for forty-eight years"). Reign length DEBATED: COU says writers give 43, 48, 63, 73 years; Tahiri says 73 (ED1 L15279). Death DEBATED: Tuhfat 1508, Ma'sumi 1519 (COU), 48 yr from 1461 gives c.1509 | ED1, COU |
+| Nando's succession crisis | after death c.1508/09 | -- | -- | Heir Jam Firoz a minor. Nando left kingdom and son to adopted son Darya Khan as regent (Tahiri). COU: Darya Khan had "such power" that adult Firoz, who preferred his harem, grew uneasy and hired Mongol (Mughal) soldiers; Ma'sumi says nobles of the Samma tribe resented Darya Khan's slaves | Boy-king vs powerful adopted-son regent, factions, Samma tribal jealousy | CLAIM-level detail, but regency and Firoz-Darya conflict TWO-READ (ED1 Ma'sumi L13313-13400, Tahiri L15220-15284; COU p.32-33) | ED1, COU |
+| Arghun over Samma | Shah Beg crossed river 15 Muharram 927 H = Dec 1520; Thatta plundered till the 20th | Arghun/Turco-Mongol, from Kandahar | Jam Firoz (fled to Pir Ar); Darya Khan killed with many Sammas | Battle near Thatta. Tarkhan-nama: "Darya Khan, with a host of Sammas, was killed". Settlement: Firoz kept south, Shah Beg north of Lakki | Conquest; Ma'sumi says Shah Beg reached Sind in 926/1520. Cousens says battle "A.D. 1519" and that Shah Beg reinstated Firoz | TWO-READ for 1520 (ED1 Tarkhan-nama L16838; HUG 926 H=1520). DEBATED: COU says 1519; Tahiri footnote says Samma ended 927 H/1521, "invasion in 921 H" (ED1 L15110); Ma'sumi text MS says 916 H, editor corrects to 926 | ED1, HUG, COU |
+| Arghun, final removal of Samma | after 1520 | -- | Jam Firoz | HUG: second engagement at Talti near Sehwan crushed Sammas "firm establishment of Shah Beg"; later Firoz fled to Kachh then Gujarat "where he died". Shah Beg d. Sha'ban 928 H = June 1522 after 15 years (Tarkhan-nama L16973) | Samma resentment of the partition | CLAIM each (HUG, ED1). Shah Beg death 1522 is PRIMARY-READ; Wikipedia's 1524 contradicts it | HUG, ED1 |
+| Tarkhan over Arghun | Rebellion Muharram 961 H = Dec 1553; Husain died after, 962 H = 1554 (HUG) | Tarkhan kin-branch of Arghuns; Mirza 'Isa governor of Fath Bagh | Shah Husain Arghun (d. childless) | Tarkhan-nama: Husain raised slaves ('Arabi Kuli, Rafik, Shaibah) over Moghals and sent contradictory letters; Moghals revolted, killed them, chose 'Isa as leader. Husain marched back, died at 'Aliputra, 20 kos from Thatta, after 32 yrs. COU: Thathah seized by 'Isa on Husain's death, who married Mah Begam. Mahmud Khan took Bhakkar, land split at Lakki hills | Husain's favouring of slaves, Arghun inability to agree on a chief | TWO-READ (ED1 Tarkhan-nama L17318-17510; COU p.34; HUG). 'Isa's own rule from c.1554/55 | ED1, COU, HUG |
+| Portuguese sack of Thatta | 1555 (COU), 1556 (COU later p., Raverty), 973 H = 1565 (Tahiri) | Portuguese from Bassein, 700 men, Pedro Barreto Rolim (COU) | -- | 'Isa asked Portuguese for help against Mahmud of Bhakkar; no longer needed, governor refused expenses in his absence; Portuguese sacked city, killed "above 8,000" (COU p.35, quotes a Portuguese-derived source) | Unpaid fee | DEBATED on year: COU 1555 and 1556; Tahiri (ED1 L15292) says 973 H/1565, "Sack and burning of Thatta by the Firingis" with 'Isa away near Bhakkar. Casualty figure CLAIM (COU only) | COU, ED1 |
+| Mughal, upper Sind | 1574 Mahmud d.; 1572? 'Isa d. | Akbar | Mahmud Khan (d. 1574); Tarkhan Baqi | Akbar confirmed governors at Bhakkar (COU p.35). Ma'sumi describes Mughal governors from Dec 1574 | -- | CLAIM (COU, ED1). 'Isa death DEBATED: COU 980 H=1572; Wikipedia 1567 | COU, ED1 |
+| Mughal over Tarkhan (lower Sind) | Khan-i-Khanan reaches Bhakkar Nov 1590; war around Sehwan/Thatta; settlement 1591/92 | Akbar, Khan-i-Khanan Abdur Rahim | Mirza Jani Beg (Tarkhan) | Ma'sumi (eyewitness, with the army): Jani Beg fought desperately, then terms; Khan-i-Khanan promised mansab 5000, took Jani to court, Thatta "graciously restored". Jani Beg had ordered Thatta destroyed and families moved to Kalyan Kot (COU) | Mughal expansion; Jani resisted for ~2 yrs | PRIMARY-READ + TWO-READ on outcome (ED1 Ma'sumi pp.251-252 printed; COU pp.35-36; HUG). Year DEBATED: ED1 footnote "1591"; COU 1591; HUG "1000 H (1591-92)"; Wikipedia 1593 | ED1, COU, HUG |
+| Jani Beg after | died of fever 25 Rajab (year not in extract); COU 1599; Wikipedia 1601 | -- | -- | Thatta then granted to son Ghazi Beg | -- | DEBATED (1599 COU vs 1601 Wikipedia only) | ED1, COU |
+| End of Mughal rule | 1737 emperor ceded Thathah to Kalhoras (COU); Feb 1739 Nadir entered Delhi, west-of-Indus provinces ceded (HUG) | Mian Nur Muhammad Kalhora; Nadir Shah | Mughal governors | Kalhora took Bhakkar 1736, Thatta 1737 (COU p.38); Nadir pursued Mian to Umarkot, took him prisoner, reinstated him for a large sum (COU) | Mughal collapse | TWO-READ (COU, HUG) | COU, HUG |
 
-Fate of losers' tombs at Makli: NO source I saw says conquerors destroyed or desecrated earlier tombs (S7 states nothing on this). Facts that exist: Darya Khan's tomb built after his death in 1521 (resembles a Rajasthani fort, S7); Jam Nizamuddin II tomb unfinished (dome never built, S4, S7). Jani Beg buried at Makli (S6, S7). Tarkhan, Arghun and Mughal tombs cluster in the south; Samma in the north (S7, S9). Whether Samma tombs were spared: UNVERIFIED. Beware legend that Isa Khan cut off craftsmen's hands (S7: legend only).
+## Fate of losers' dead/tombs (what texts say)
+- Shah Husain Arghun: body carried to Thatta, "temporarily deposited in the Makali Hills", after two years sent to Mecca (ED1 Tarkhan-nama L17496). So he was NOT left at Makli (PRIMARY-READ, one text).
+- Darya Khan's tomb at Makli exists (Wikipedia, not re-checked); Nando's tomb described by COU as one of the more conspicuous mausolea on Makli; dome unfinished (Wikipedia/Cousens via Wikipedia).
+- 'Isa Khan (Tarkhan) buried on Makli hill (COU). Hughes dates the "Mirza Isa Khan" tomb 1620-37 and says there is a second tomb of same name in Tatta town; Jani Beg and Ghazi Beg tombs are on Makli (HUG).
+- No text I read says any dynasty destroyed a predecessor's tombs. UNVERIFIED.
 
 ## Dates conflict
-- Samma start: 1335 (popular, Wikipedia Makli page) vs 1351 (Jam Unar expels Hamir). 1333 = Unar as Malik of Sehwan. Use "mid-14th century, c.1351" in narration.
-- Nando: died 1508 vs 1509; tomb "completed 1510".
-- Arghun conquest: battle 21 Dec 1520; Feroz homage early 1521; CRL text puts sack 1521; one source 1524 for final Samma end.
-- Shah Beg death 1524 (S8) - other sources say 1522; not checked.
-- Shah Husayn: end 1554 vs 1555; death 1556 (S8).
-- Tarkhan start: 1554 vs 1555. Isa died 1567.
-- Mughal conquest: 1591 (campaign), 1592 (1 Nov), 1593 (28 Mar, Jani's abdication).
-- End of Mughals: 1736, 1737, 1739.
+- Samma start: 1351 (COU, HUG) vs 843 H/1439 (Tahiri, flagged by editors) vs 1335 (Wikipedia only).
+- Arghun conquest: Dec 1520 (Tarkhan-nama, HUG) vs 1519 (COU) vs 1521 (Tahiri footnote).
+- Shah Beg death: June 1522 (Tarkhan-nama) vs 1524 (Wikipedia).
+- Portuguese sack: 1555/1556 (COU) vs 1565 (Tahiri in ED1). Wikipedia's 1555 matches COU.
+- Mughal conquest: 1591 vs 1591-92 vs 1593.
+- Mughal end: 1736/37 (Kalhoras) vs 1739 (Nadir).
 
 ## Sources and access
-- S1 Wikipedia "Second Battle of Thatta" https://en.wikipedia.org/wiki/Second_Battle_of_Thatta (READ PART via summariser). Cites Masumi, Tahiri, Panhwar 1983, Lari 1994, Anooshahr 2023: not seen.
-- S2 Wikipedia "Tarkhan dynasty" https://en.wikipedia.org/wiki/Tarkhan_dynasty (READ PART). One cited source (Shoro 2017) is weak; Davies p.628 incomplete.
-- S3 Wikipedia "Sindh Sultanate", "Samma dynasty", "Arghun dynasty" (SNIPPET ONLY via search).
-- S4 Wikipedia "Jam Nizamuddin II" https://en.wikipedia.org/wiki/Jam_Nizamuddin_II (READ PART). Cites Panhwar 1983, Baloch 2006, Khan 2006, Cousens 1929.
-- S5 Wikipedia "Jam Feroz" (SNIPPET ONLY).
-- S6 Wikipedia "Mirza Jani Beg Tarkhan" https://en.wikipedia.org/wiki/Mirza_Jani_Beg_Tarkhan (READ PART). Cites Lari 1994, Masumi 1938, Tuhfat-ul-Kiram, Tabaqat-i-Akbari, EI.
-- S7 Wikipedia "Makli Necropolis" https://en.wikipedia.org/wiki/Makli_Necropolis (READ PART).
-- S8 Wikipedia "Arghun dynasty" https://en.wikipedia.org/wiki/Arghun_dynasty (READ PART). Cites C. Collin Davies EI "Arghun" 1960, Siddiqi trans. Masumi 1972, Ansar Zahid Khan "The Tarkhans" 1970, Tarkhan-nama 1965.
-- S9 Wikipedia "Thatta", "Thatta Subah", Dawn 753604 https://dawn.com/news/753604 (SNIPPET ONLY).
-- COULD NOT ACCESS / NOT OPENED: Elliot & Dowson vol.1 (archive.org historyofindiaas01elli; jatland chapter VII = 403); Masumi; Tahiri; Tuhfat-ul-Kiram; Cousens 1929; Hughes Gazetteer; Encyclopaedia Iranica (no entry surfaced); EI "Arghun"/"Tarkhan"/"Thatta"; Sahitya Akademi "History of Sind" PDF (seen in results only); Lari "A History of Sindh".
+- ED1 Elliot & Dowson vol.1: READ PART via OCR djvu.txt (Ma'sumi extract, Tahiri, Tarkhan-nama passages). URL above. The Appendix on the Portuguese, cited in a footnote, was not found in vol.1 text: not read.
+- COU Cousens 1929: READ PART (history outline, Makli passages located by grep, not read fully). The Ma'sumi translation cited is Malet's.
+- HUG Hughes 1876: READ PART (history section only).
+- Wikipedia pages (Second Battle of Thatta, Tarkhan dynasty, Jani Beg, Makli, Arghun dynasty): leads only, from pass 1.
+- NOT ACCESSED: Encyclopaedia Iranica, EI "Arghun"/"Tarkhan"/"Thatta", Tuhfat-ul-Kiram original, Lari 1994, Barros/Couto/Faria y Sousa (Portuguese originals).
 
 ## Gaps
-1. No primary text read: verify Arghun conquest, Tarkhan coup and Jani Beg surrender wording in E&D vol.1 (Masumi/Tarkhan-nama extracts) and Lari 1994 (or Siddiqi trans. Masumi 1972).
-2. Portuguese sack 1555: only one secondary source; need Portuguese (Barreto Rolim) chronicle or EI/Davies; casualty figures.
-3. Fate of Samma/Arghun tombs and dead (e.g. where Shah Beg is buried; Feroz's death in Gujarat), plus Mughal end 1736 vs 1739 and Soomra-to-Samma 1335 vs 1351. Cousens 1929 and Hughes Gazetteer not read.
+1. Portuguese sack year (1555/56 vs 1565): need Portuguese chronicles or Raverty; the 8,000 figure rests on COU alone.
+2. Which tombs belong to which losers (Samma vs Arghun at Makli) and any treatment of them: no text read says; need Cousens' Makli chapter in full and Ma'sumi on 'Isa's burial.
+3. Mir Ma'sum's own date for the Jani surrender and Soomra-to-Samma 1335 vs 1351 reasoning; Iranica/EI not checked.
