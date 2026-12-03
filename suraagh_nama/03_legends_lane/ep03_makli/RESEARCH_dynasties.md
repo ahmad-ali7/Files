@@ -46,3 +46,39 @@ HUG = Hughes, Gazetteer of the Province of Sind, 2nd ed. 1876, https://archive.o
 1. Portuguese sack year (1555/56 vs 1565): need Portuguese chronicles or Raverty; the 8,000 figure rests on COU alone.
 2. Which tombs belong to which losers (Samma vs Arghun at Makli) and any treatment of them: no text read says; need Cousens' Makli chapter in full and Ma'sumi on 'Isa's burial.
 3. Mir Ma'sum's own date for the Jani surrender and Soomra-to-Samma 1335 vs 1351 reasoning; Iranica/EI not checked.
+
+## Round 3 (historians)
+Access key: READ PASSAGE / SNIPPET ONLY / COULD NOT ACCESS. Tool notes: archive.org /stream/ URLs returned HTML here; /download/<id>/<file>_djvu.txt works (file name from archive.org/metadata/<id>).
+KB = Mirza Kalich Beg, History of Sind vol. II (Karachi, 1902), https://archive.org/details/history-of-sindh-volume-ii-by-mirza-kalichbeg (OCR full text, noisy). Largely a rendering of Tuhfat-ul-Kiram/Tarkhan-nama (his own sources named in text). Page numbers not reliable in OCR.
+
+### A. Portuguese sack of Thatta: date RESOLVED (to early 1557)
+- FACT (READ PASSAGE, Subrahmanyam text as reproduced in Sindh Courier Part I, 19 Oct 2022, https://sindhcourier.com/?p=20852): Mirza 'Isa's envoy reached Goa late 1556; Pero Barreto Rolim's fleet reached Sind early 1557; Isa was away besieging a fortress, only his young son in Thatta; Rolim sacked in Feb-ish 1557. Quotes Couto.
+- FACT (READ PASSAGE, Floor 2008, fn.6): Couto, Decada VII, bk i, p.279 and Subrahmanyam p.52 cited for the sack; Floor dates Isa's request to 1556 and booty "dous milhoes de ouro".
+- So: 1555 (Cousens) = year the Goa fleet/campaign began (Wikipedia, UNVERIFIED in primary); 973 H/1565 (Tahiri) is too late = Tahiri error. Best date: early 1557. Label: DEBATED only by Cousens/Tahiri; Portuguese-source scholarship agrees on 1556-57. I did NOT read Couto, Barros or Faria e Sousa directly (COULD NOT ACCESS).
+- CLAIM (SNIPPET ONLY, Sindh Courier Part II, ?p=20940): ~8,000 dead per Couto, but Subrahmanyam says Couto exaggerates; a large mosque outside town damaged ("possibly Dabgir Masjid" is the site's gloss). Danvers, Portuguese in India vol.1 (W.H. Allen, 1894) p.508 is the English source of "over 8,000" (via Wikipedia, SNIPPET ONLY). 
+- Kalich Beg (READ PASSAGE) calls them "Europeans" sent for by Isa who plundered Thatta and burned buildings by the river; he dates Isa's Bhakkar siege Rabi II 963 H and calls it "1555 A.D." (that H month is early 1556 CE, a conversion slip: DEBATED, my check). He gives Isa's death 974 H = 1566 after 18 years (vs COU 980 H/1572; Tahiri 973 H): isa death DEBATED, KB/Tuhfat 1566 is a third reading.
+
+### B. Fate of the dead and tombs
+- FACT-level (KB, READ PASSAGE, Tuhfat-based): Shah Beg Arghun died 1521-ish (KB's year; ED1 says Sha'ban 928 H) and "the coffin was sent to Mecca" for burial. So Shah Beg also went to Mecca, not Makli.
+- KB READ PASSAGE: Shah Husain: coffin first buried by the river at Mir Ahmad Wali's compound, within 3 months moved to a mausoleum "built on the Makli hills", after two years carried to Mecca, buried beside his father. Matches Tarkhan-nama (ED1) with extra detail: widow wanted Mecca; Mirza 'Isa met the body at Thatta. Makli tomb for the Arghun himself was therefore a temporary one; whether it still stands UNVERIFIED.
+- KB READ PASSAGE: Mirza 'Isa's death hushed up till son Baqi arrived; body "buried on the Makli hill". Other Tarkhan/Mughal-era burials on Makli in KB (Baqi's line, Jani/Ghazi per HUG).
+- No scholarly text read mentions desecration, reuse or destruction of Samma tombs by Arghuns/Tarkhans. UNVERIFIED (absence in what I read). Darya Khan: Wikipedia/Dawn snippets say his tomb stands, fort-like Rajasthani style, built after 1521 (SNIPPET ONLY, Wikipedia/Dawn 1345517). Jam Feroz fled to Gujarat and died there (HUG, round 2), so no Makli tomb for him; UNVERIFIED if a cenotaph exists.
+- Makli layout: Samma graves north, Arghun/Tarkhan/Mughal south (SNIPPET ONLY, Wikipedia-derived web summaries).
+
+### C. Why they rose (scholarly accounts, what I could access)
+- Arghun: Shah Beg pushed out of Kandahar by Babur's siege 1520-22; he moved into Sind 1520 seeking a new base (SNIPPET ONLY: Wikipedia; historyofwar.org "Siege of Kandahar 1520-6 Sept 1522" not read). UNESCO History of Civilizations of Central Asia vol. V gives a conflicting 1517 expulsion (SNIPPET ONLY, that PDF's link redirected: COULD NOT ACCESS full). DEBATED: Kandahar chronology. Samma weakness: boy-king Firoz vs regent Darya Khan (round 2 TWO-READ); Wikipedia adds that Firoz's mother invited Shah Beg (SNIPPET ONLY, one-source CLAIM).
+- Tarkhan: round 2 stands (Husain's slave favouritism, Moghal revolt). KB READ PASSAGE adds Isa/Mahmud rivalry over Bhakkar-Thatta split and Mah Begum's role.
+- Mughal/Akbar: KB READ PASSAGE says Akbar, having taken most of Hindustan, in 998 H (1589-90) resolved to subdue Mirza Jani Beg who was behaving "like an equal"; Khan-i-Khanan sent. This is the Mughal-side reading; Akbar's wider Sind policy (Gujarat link, Qandahar route, Arabian Sea trade) not found in a scholarly text I read. UNVERIFIED / GAP.
+- Samma origin/Soomra decline (1335 vs 1351): not resolved. Not found in any text read this round.
+
+### D. Standard historians and books (verified bibliographic data only)
+1. Mirza Kalich Beg, History of Sind vol. II, Karachi, 1902. READ PASSAGE (OCR). Best English-readable Persian-chronicle digest. Link above.
+2. M. H. Panhwar, Chronological Dictionary of Sind, Institute of Sindhology (Jamshoro), publication no. 99, (c)1983; 531 pp. Entries by year with sources. SNIPPET ONLY (search summary). Not found as full text. Panhwar's PDFs are hosted at sanipanhwar.com/uploads/books/... (links appeared in results; not opened).
+3. Sanjay Subrahmanyam, "The Portuguese, Thatta and the External Trade of Sind, 1515-1635", Revista de Cultura (Macao) V-I nos. 13/14, Jan-Jun 1991, pp.48-58. Key for sack date. SNIPPET/EXCERPT via Sindh Courier reproduction (parts I-III, sindhcourier.com), original COULD NOT ACCESS.
+4. Willem Floor, "The first Dutch voyage to Thatta (1631). The Journal of Gregorij Cornelisz", Anais de Historia de Alem-Mar IX (2008) pp.381-421, https://doi.org/10.57759/aham2008.37374 . READ PASSAGE (PDF, open access); useful footnotes on Portuguese in Sind (Couto citation).
+5. Suhail Zaheer Lari, A History of Sindh: web results show a PDF copy hosted on sanipanhwar.com with chapters "The Arghuns", "The Tarkhans". SNIPPET ONLY; I did not open it or confirm publisher/year (UNVERIFIED bibliographic details).
+- Other verified-to-exist items: Tarkhan Nama (Persian, Mir Muhammad b. Sayyid Jalal Tattavi), scan at archive.org id TarkhanNamaTarikhESindDarZamanEArghunOTarkhan-SayyidMirMuhammadBinSayyidJalalTattaviFarsi and TarkhanNamaFarsi (Persian: not read). Tuhfat-ul-Kiram Urdu translation: archive.org id Tuhfat-ul-kiramurduTranslation (not read). Raverty, Notes on Afghanistan and part of Baluchistan (1880), archive.org dli.csl.8522 and notesonafghnist00ravegoog; djvu download returned HTML/partial, no Sind passages grepped: COULD NOT ACCESS in usable form. Lambrick: archive.org has Sir Charles Napier and Sind (1952) and Sind Before the Muslim Conquest (1973, History of Sind Series vol. II, ed. Gabrieli/Lambrick-series), but those are other periods, not Arghun-Tarkhan.
+- COULD NOT CONFIRM exact titles/years: Mumtaz Pathan (Sindhi Adabi Board) on Arghuns/Tarkhans (search found only his Arab-rule work), N.A. Baloch, A.H. Dani on Thatta, Schimmel on Sind, Iranica "Arghun" (HTTP 403), EI entries. Do not cite these as books until verified.
+
+### Remaining gaps
+- Primary Portuguese chronicles (Couto Decada VII bk i; Barros; Faria e Sousa) unread; Akbar's Sind policy scholar; Samma origin/1335-1351; Cousens Makli chapter full text for tomb-by-tomb attribution; Raverty on Arghuns.
