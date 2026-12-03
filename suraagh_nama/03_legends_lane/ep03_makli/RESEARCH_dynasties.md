@@ -82,3 +82,30 @@ KB = Mirza Kalich Beg, History of Sind vol. II (Karachi, 1902), https://archive.
 
 ### Remaining gaps
 - Primary Portuguese chronicles (Couto Decada VII bk i; Barros; Faria e Sousa) unread; Akbar's Sind policy scholar; Samma origin/1335-1351; Cousens Makli chapter full text for tomb-by-tomb attribution; Raverty on Arghuns.
+
+## Round 4 (origins and politics)
+Access: READ PASSAGE (archive.org djvu OCR text, keyword-grepped). Ids: Cousens zhpx_the-antiquities-of-sind...; Hughes dli.ernet.1326; ED = india.history.resource.371 (vol1), .107659 (vol6); Akbarnama vol3 = tvsq-the-akbarnama-volume-3...; Couto = daasiadejoodebar07p1barr.
+### 1 Samma origin / Soomra end (1335 vs 1351)
+- FACT (READ, Hughes Intro p.27-28): Sumra decline after Khafif; Samma "had some time before come from Kachh", killed last Sumra Armil, put Jam Unar on throne "about h.752 (a.d.1351)". Tuhfat/ED1 p.~224 same: Samma from Kachh, Unar chosen.
+- CLAIM (READ, Cousens p.51): Sammas "of Rajput descent", Jarejas of Kachh derive from them; Sumras "ousted... A.D. 1337" (fn: Raverty, Mihran of Sind 502n) yet Unar "(A.D. 1351)". Cousens fn: Tuhfat gives Sumras 505 yrs; "Elliot says expelled 1251".
+- CLAIM (READ, ED1 Appendix p.497): Sammas "unquestionably Rajputs of the great Yadava stock" (Elliot's view; link to Alexander's Sambus = speculation).
+- RESOLVED: 1351 = Unar's accession (Hughes, Cousens). 1335 not in any text read (earlier "Wikipedia only" stands); nearest is Cousens/Raverty 1337 for the Sumra fall, so a 14-yr gap or two readings = DEBATED. Elliot's 1251 = third reading. Use "mid-1300s".
+### 2 Akbar, Tarkhans, Jani Beg
+- FACT (READ, ED1 Tuhfat p.~326): after Mujahid took Bhakkar from Mahmud Kokaltash, Muhammad Baqi feared Akbar and sent daughter in marriage. Cousens: Mahmud d.1574; governors of Bhakkar then Mughal appointees.
+- NOT FOUND: a "Baqi Beg defeated 1573" battle; no match in Cousens, ED1 or Akbarnama vol3 greps. Treat as UNVERIFIED, do not air.
+- FACT (READ, Beveridge Akbarnama III, fn): motive, Qandahar: Akbar "proposed to take Qandahar" from the Mirzas; Khan-Khanan sent 24 Mihr (Jan 1590) but by Sind "from self-interested motives... spoils of Sind". Jani Beg's offence: he "had not paid his respects to Akbar at Lahore". Cousens: Jani "assuming an equality" with emperor. Mughal view only.
+- FACT (READ, Akbarnama III): Jani fought at a river fort near Ampur; submitted; ED1 Ma'sumi: Khan-Khanan went on to Thatta and Lahori-bandar, then took Jani to court. Akbarnama: Thatta fief changed, Jani given mansab 3000 and Multan (1592 context); ED1 Tahiri: mansab 5000, Thatta restored, Khusro Khan named son-in-law (sources DIFFER on rank).
+- FACT (READ, Akbarnama III p.1172, Beveridge): Jani died of drink-related illness, paralytic, 18 Bahman 1009 = 23 Jan 1601; territory restored to son Ghazi. DEBATED: Cousens 1599/1008 H, Tahiri says died on 25 Rajab on Deccan campaign. Best: Jan 1601 (Abul Fazl, contemporary).
+- Burial: Cousens p.~9721: Makli mausoleum of "Mirza Jani Beg bin Paindah Beg, and of Ghazi Beg"; Ghazi d.1610 at Kandahar, body brought, buried "near his father". Where Jani died (court/Deccan) and how his body travelled: NOT in texts read.
+### 3 Tomb timing (1570-1640)
+- No text found tying tomb-building to rivalry or patronage between dynasties. GAP. What the sources do give: Cousens says masonry/tilework like Gujarat and Fatehpur Sikri (fn); Jani's brick facing with enamel; Isa Tarkhan built his own tomb in his garden (ED1 Tuhfat: "a tomb, which he had constructed"); Jani encouraged commerce, reformed coinage (Cousens). Wealth/trade link is inference only: INFERENCE.
+### 4 Thatta founding
+- CLAIM (READ, Cousens p.~1 of Thatta chap.): "present town probably founded about the middle of the fifteenth century". Tarikh-i-Tahiri: Jam Nanda (Nizamuddin) after living at Samui, chose lucky day, site near Samui, "with the assent of the Jam". Tuhfat: founded by "Jam Paniya" (name garbled in OCR); McMurdo: Nizamuddin 1475; Raverty: Jam Tamachi (thinks Tahiri confused Junan/Nanda).
+- Best answer: Samui (Sammanagar, 3 mi NW, under Makli) was the older Samma seat; Thatta founded c.1450-75 by Jam Nizamuddin (Nindo) per Tahiri/McMurdo; DEBATED (Raverty). Cousens: Babiniya credited with Samui, others say Paniya.
+### 5 Death years
+- FACT (READ, ED1 Tahiri): Shah Beg d. Sha'ban 928 H = June 1522 after 15 yrs; chronogram "Shahr Sha'ban". CONFIRMED 1522 (not 1521/1520; his 1520 is the arrival).
+- Isa Tarkhan: Tuhfat says reigned "fourteen years", buried in own garden tomb; from Dec 1553 start that implies ~1567-68. Cousens: 980 H/1572, buried on Makli. Round-3 KB: 974 H/1566. Still DEBATED: 1566/67 (974-75 H) vs 1572. Cousens's own 1568 date for Baqi's early events fits earlier death. Lean 1566-68, UNVERIFIED exact.
+### 6 Portuguese sack, original text
+- FACT (READ, Couto Dec.VII liv.III cap.XIII-XIV, OCR): Rolim left Bassein, reached Diu "vespera de Natal", then Sind; found the prince "moço de doze annos" in the city, father away in the field. Loss "passante de dous milhões de ouro", "perto de oito mil pessoas". So Dec 1556 sail, early 1557 sack consistent. Cousens 1555 and "8,000" both trace to Couto. Cap. text gives no year in passage read; Barros not checked.
+### Remaining gaps
+Baqi 1573 claim; Jani's burial journey; patronage-rivalry text for tombs; Isa exact year (Tarkhan-nama Persian unread); Samma 1335 source; Raverty Mihran of Sind p.502 not opened.
