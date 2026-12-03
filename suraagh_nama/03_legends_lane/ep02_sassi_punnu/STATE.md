@@ -15,7 +15,7 @@ BUILD_SPEC.md (26 scenes), IMAGE_GEN_GUIDE_EP2.md (P01-P18), VO_ELEVENLABS.md (2
 ## Open
 - City spelling: بھنبھور (DECIDED, final).
 - MOTION_SPEC.md written; local session executes it.
-- Packaging (title, thumbnail, description, tags) not yet drafted.
+- Packaging drafted in PACKAGING.md; chapter times + thumbnail art pending.
 
 ## Next
 Local: images P01-P18 -> motion -> VO -> 480p preview -> cloud review -> HD render -> upload unlisted.
