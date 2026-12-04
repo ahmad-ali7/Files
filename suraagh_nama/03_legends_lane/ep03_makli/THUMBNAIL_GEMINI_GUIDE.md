@@ -67,10 +67,9 @@ Gemini may redraw details: inspect and reject if domes/tombs changed.
 Font: Noto Nastaliq Urdu Bold (or your Nastaliq); numerals: Anton (or a heavy condensed sans). Everything white with 4 px black outline + soft dark shadow.
 | Element | Content | Position (on 1280×720) | Size | Colour |
 |---|---|---|---|---|
-| Top | `1351 → 1840` | centred, y 14–140 | ~128 px (cap height) | white, arrow gold (#FFD45A) |
-| Left label | ٹھٹھہ: مٹ گیا | x 20–580, y ≈ 380–520 | ~76 px | warm cream (#FFE2A0) |
-| Right label | مکلی: آج بھی زندہ | x 660–1260, y ≈ 380–520 | ~76 px | cool ice-blue (#BFE6FF) |
-| Bottom | چار بادشاہتیں، ایک پہاڑی | x 170–760, y ≈ 655–700 | ~42 px | white |
+| Top | `1351 → 1840` | centred, y 6–150 | ~150 px | gradient #FFFDF0→#FFE08A→#FFB43A, outline #0B0614 (14–18 px at 1280 wide) |
+| Sub-title (under years) | ٹھٹھہ: مٹ گیا | centred, y ≈ 160–300 | ~104 px | same gradient |
+| Bottom | مکلی: آج بھی زندہ ہے | x 70–1000, y ≈ 520–680 | ~104 px | same gradient; keep right 250 px empty |
 Rules: ≤ 3 text blocks · keep bottom-right 220×90 px empty (duration badge) · Nastaliq has tall ascenders: allow 1.9 line-height so it doesn't clip · test contrast over the busiest background.
 
 
@@ -80,19 +79,20 @@ Attach BOTH finished images (Thatta = left plate, Makli = right plate) in one ch
 **3A: mix (no text)**
 > Merge the two attached images into ONE seamless 16:9 image (2560×1440). Use the warm golden Thatta image for the left side and the cool blue-violet Makli image for the right side, joined along a slanted seam running from the top at about x=52% down to the bottom at about x=46%. At the seam the warm city dissolves into dusty haze and cool mist, as if time is passing from left to right, and a thin pale-gold line of light follows the seam. Keep both scenes exactly as they are: do not redraw or change any building, tomb, boat or person. Keep one continuous horizon at exactly 55% of the frame height. Match grain and contrast between the two halves, but keep warm light on the left and cool light on the right. A few golden dust particles drift from left to right across the seam. No text, no letters, no numbers, no watermark, no new objects. Keep the lower-right 15% dark and simple and the top 30% clean sky.
 
-**3B: add the text (only after 3A looks right)**
-> Using the merged image exactly as it is, add the following text, large and clean, in white with a thick black outline and a soft dark shadow so it stays readable at tiny sizes. Do not change anything else in the image.
-> 1. **Top centre**, very large, bold condensed sans-serif numerals: `1351 → 1840` (the arrow in gold, #FFD45A), spanning about 40% of the image width, in the top 20% of the frame.
-> 2. **Left side**, mid-height, medium-large, Urdu Nastaliq calligraphy, warm cream colour (#FFE2A0): `ٹھٹھہ: مٹ گیا`
-> 3. **Right side**, mid-height, same size, Urdu Nastaliq calligraphy, ice-blue colour (#BFE6FF): `مکلی: آج بھی زندہ`
-> 4. **Bottom-left to centre**, smaller, white, Urdu Nastaliq: `چار بادشاہتیں، ایک پہاڑی`
-> Write the Urdu exactly as given, letter for letter, right-to-left, with correct joining and dots; do not translate or change any word. Leave the bottom-right corner (about 220×90 px at 1280×720) completely empty. Do not add any other text, logo or watermark. Keep line spacing generous so the Nastaliq tails do not clip.
+**3B: add the text (only after 3A looks right) — layout v2 (Ahmad): 3 text blocks, much bigger**
+> First analyse the background of the merged image: note the colour and brightness of the sky behind the top-centre text (warm amber on the left half, deep indigo on the right half, a bright seam in the middle) and of the dark ground behind the bottom text. Then add the text below, choosing fills that contrast strongly with what is directly behind each line. Use a **warm cream-to-gold vertical gradient fill (#FFFDF0 at top, #FFE08A middle, #FFB43A bottom)**, a **thick near-black outline (#0B0614, about 6% of the text height)** and a soft dark drop shadow, so the text stays readable over both the bright amber side and the dark indigo side, and at tiny sizes. Make the text LARGE. Do not change anything else in the image.
+> 1. **Top centre**, very large bold condensed sans-serif numerals, taking about 45% of the image width and the top 20% of the frame: `1351 → 1840` (the arrow may be pure white or gold).
+> 2. **Directly under it, centred**, large Urdu Nastaliq calligraphy, about 70% of the height of the numerals, same gradient and outline: `ٹھٹھہ: مٹ گیا`
+> 3. **Bottom centre-left**, very large Urdu Nastaliq calligraphy, same gradient and outline, ending before the last 18% of the width so the **bottom-right corner (about 220×90 px at 1280×720) stays completely empty**: `مکلی: آج بھی زندہ ہے`
+> Write the Urdu exactly as given, letter for letter, right-to-left, with correct joining and dots; do not translate or change any word. Do not add any other text, logo or watermark. Leave generous space above and below the Nastaliq lines so the tails do not clip.
 
 **3C: fix wrong text (repeat until exact)**
-- "The Urdu in label 2 has a wrong letter. It must read exactly: ٹھٹھہ: مٹ گیا. Correct only that label."
-- "Label 3 must read exactly: مکلی: آج بھی زندہ. Correct only that label."
-- "Make all text larger and thicker so it is readable at 168×94 pixels."
-- "The year range must read exactly 1351 → 1840 (digits 1, 3, 5, 1, arrow, 1, 8, 4, 0)."
+- "The second line must read exactly: ٹھٹھہ: مٹ گیا. Correct only that line."
+- "The bottom line must read exactly: مکلی: آج بھی زندہ ہے. Correct only that line."
+- "Make all text 20% larger and thicker so it is readable at 168×94 pixels."
+- "The year range must read exactly 1351 → 1840."
+- "The text is hard to read over the bright seam; darken the outline and brighten the fill behind it, change nothing else."
+**Colour logic (why this gradient):** the top text sits across a bright amber sky (left) and dark indigo (right): a bright cream-gold fill with a near-black outline reads on both. The bottom text sits on dark ground/graves: the same bright fill pops even more. One gradient for all three lines keeps the thumbnail unified. If the background changes (e.g., a darker left half), keep the fill bright and thicken the outline; do not use blue or purple text.
 
 **Fallback (recommended for the FINAL file):** ask Gemini only for 3A, then add the text locally (Noto Nastaliq Urdu Bold + Anton, positions in the table above). Local text is always spelled correctly and sharper. Use Gemini's text only as a layout reference.
 **Final checks:** spell every Urdu word aloud against the script; confirm numerals; confirm bottom-right empty; view at 168×94; save as PNG 1280×720 (under 2 MB for YouTube).
