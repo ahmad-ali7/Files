@@ -1,0 +1,63 @@
+scene,start_s,end_s,dur_s,start_tc,anchor_unit,method,type,motion,anchor,visual
+S01,0.0,2.34,2.34,00:00.00,1,anchor 100%,"R-VID (fallback: Earth Studio 24.753, 67.900)",slow push,ایک پہاڑی کے دامن میں,"Aerial dawn drift over Makli hill, tombs to horizon (best drone shot)"
+S02,2.34,7.94,5.6,00:02.34,2,est-snap,GEM/ARC,"A, 1.5 s each",چار بادشاہتیں … چڑھ دوڑتی ہیں,4-shot flash: Samma riders · Arghun horse-archers · Tarkhan banner · Mughal elephants
+S03,7.94,15.26,7.32,00:07.94,3,anchor 100%,R-VID/R-PHO,A,ایک اور شہر آباد ہو رہا ہے,"Ground-level tomb alley, low wide"
+S04,15.26,19.86,4.6,00:15.26,5,anchor 100%,GEM (2-frame dissolve),B dust,وہ اجڑ گیا,Painted Thatta at height → same view empty
+S05,19.86,21.12,1.26,00:19.86,7,anchor 100%,R-VID,still hold,وہ آج بھی زندہ ہے,**Silence beat.** Shrine lamps / visitors at a mazar
+S06,21.12,27.02,5.9,00:21.12,8,anchor 100%,R-PHO + B,A,قبروں کی گنتی,"Rows of graves; number glyphs flicker (3 numbers, unlabelled)"
+S07,27.02,32.9,5.88,00:27.02,9,anchor 100%,R-PHO,A,ایک ہی ٹیلے پر,Tombs of different eras side by side
+S08,32.9,38.7,5.8,00:32.90,10,anchor 100%,R-PHO,A,خالی کیسے ہو گیا,Empty arches/streets of Thatta (real)
+S09,38.7,42.6,3.9,00:38.70,12,anchor 100%,R-PHO/GEM,B,مکہ کے نام پر,Mosque silhouette on hill at dusk
+S10,42.6,49.86,7.26,00:42.60,14,est-snap,design,—,—,Title card: مکلی: وہ شہر جسے کسی نے گِنا نہیں
+S11,49.86,58.39,8.53,00:49.86,15,anchor 100%,R-VID,A,ٹھٹھہ کے پاس اُس پہاڑی پر,"Ground POV on the hill, domes to horizon"
+S12,58.39,59.19,0.8,00:58.39,16,anchor 100%,MAP,B,دس مربع کلومیٹر,"Map: Makli area outline (Earth Studio/OSM) + ""10+ km²"" label"
+S13,59.19,67.28,8.09,00:59.19,16,anchor 89%,R-VID/R-PHO,A,اکیس مزار,"Visitors at a shrine, flowers/lamps"
+S14,67.28,121.02,53.74,01:07.28,17,anchor 100%,design,stagger-in,تین مختلف عدد,Three number plates with sources (Dawn · UNESCO · Heritage Foundation)
+S15,121.02,166.34,45.32,02:01.02,26,est-snap,PLATE,slow zoom,Cousens … Kennedy,"PLATE: Cousens 1929 p.111, ""Kennedy … not less than a million"" line highlighted"
+S16,166.34,167.14,0.8,02:46.34,31,anchor 75%,R-VID,push,اندازے ہی ہیں,Drone over densest tomb field
+S17,167.14,167.94,0.8,02:47.14,31,est-snap,R-VID/R-PHO,A,قبرستان وہیں بنتے ہیں,Pull back from hill to Thatta town today
+S18,167.94,168.74,0.8,02:47.94,31,est-snap,GEM,A+B,جام نظام الدین کا نام,"Thatta skyline painting, river + boats (Samma look)"
+S19,168.74,169.54,0.8,02:48.74,31,est-snap,design+PLATE,—,ویکیپیڈیا … ڈان … رورٹی,"Source cards (1495 / ""fortified city"") + PLATE: Cousens note quoting Raverty on the name ""Thathah"" (find via OCR phrase ""Raverty tells us"")"
+S20,169.54,178.2,8.66,02:49.54,32,anchor 100%,GEM,A,کچھ کے علاقے سے راجپوت,Riders crossing dry land toward the Indus
+S21,178.2,182.34,4.14,02:58.20,33,est-snap,GEM,B,Armil … 1351,Silhouette at court + date card 1351 (no gore)
+S22,182.34,190.37,8.03,03:02.34,34,anchor 100%,GEM→R-PHO,A,ایک مسجد کی بنیاد,The hill with a small mosque rising (painted) cross-dissolve to real hill
+S23,190.37,205.23,14.87,03:10.37,35,anchor 72%,GEM,A,Shaikh Hammad … Jam Tamachi,"Two figures from behind, hand pointing at hill"
+S24,205.23,208.02,2.79,03:25.23,36,est-snap,PLATE,zoom,Burton 1851,PLATE: Burton/Cousens note on Tamachi's mosque
+S25,208.02,232.82,24.8,03:28.02,37,anchor 73%,R-VID→GEM,A,Kinjhar … Nuri,"Kinjhar lake dusk, real; then painted fisher-girl at water (legend world)"
+S26,232.82,244.87,12.05,03:52.82,39,est-snap,GEM,B,حاجی … مکہ,Pilgrim figure on the hill (back view)
+S27,244.87,263.96,19.09,04:04.87,41,anchor 100%,R-PHO + GEM,A,Mai Makli,"Real tomb photo, then goats at dusk (painted)"
+S28,263.96,292.85,28.89,04:23.96,43,est-snap,PLATE+ARC,zoom,'Afif / Firoz Shah,PLATE: Elliot & Dowson page (the holy woman line) + army painting
+S29,292.85,320.89,28.04,04:52.85,46,anchor 100%,R-PHO/R-VID,slow push,Jam Nizamuddin کا مقبرہ,"Unroofed tomb, wall-line at dome springing highlighted"
+S30,320.89,335.63,14.73,05:20.89,51,anchor 87%,GEM,B stars,قاضی عبداللہ … خواب,"Night sky dream (painted), figure looking up"
+S31,335.63,352.72,17.09,05:35.63,52,anchor 73%,design,cut,1520 کا سیاہ دن,"Black card + single drum + tomb silhouette; **breath of silence before ""1520""**"
+S32,352.72,353.52,0.8,05:52.72,54,anchor 77%,GEM,A,Shah Beg … دریا پار,Horse archers crossing a wide river (painted)
+S33,353.52,367.55,14.03,05:53.52,54,anchor 74%,GEM,B,Jam Feroz بھاگ نکلتا ہے,"Single rider fleeing, dust (back view)"
+S34,367.55,377.84,10.29,06:07.55,56,est-snap,GEM,A,1522,Empty throne (painted) + date card
+S35,377.84,390.63,12.79,06:17.84,58,anchor 89%,GEM,"A, **C optional**",تابوت … مکہ,Camel caravan carrying a covered bier into the desert (back/distance)
+S36,390.63,400.52,9.89,06:30.63,60,est-snap,GEM,A,1553 بغاوت,"Soldiers gathering, torches/banners, tent"
+S37,400.52,416.2,15.68,06:40.52,61,est-snap,R-PHO+PLATE,A,Shah Husain … تین مہینے,Real Makli tomb/mausoleum shot + Kalich Beg PLATE
+S38,416.2,429.0,12.8,06:56.20,64,est-snap,GEM,A,دو سال بعد … مکہ,"Second bier on camel (reuse S35 style, different framing)"
+S39,429.0,434.74,5.74,07:09.00,66,anchor 100%,ARC/GEM,**C candidate**,سمندر سے آتی ہے,"Horizon of ships (16th-c. carracks/galleys), painted sea"
+S40,434.74,464.96,30.22,07:14.74,67,anchor 76%,ARC/GEM,A,پرتگالی کون تھے,"Goa-harbour feel: ships, cannon, crosses on sails"
+S41,464.96,490.87,25.91,07:44.96,70,est-snap,PLATE,zoom,Couto … آٹھ ہزار,"PLATE: Cousens, *Antiquities of Sind*, Outline of History (p.35 per his index): 700 men / Pedro Barreto Rolim / expenses refused / ""above 8,000""; text only, no gore"
+S42,490.87,503.25,12.38,08:10.87,74,anchor 100%,R-VID,orbit,Isa Khan the Second,"Real tomb (largest-looking building), drone orbit"
+S43,503.25,522.18,18.93,08:23.25,75,anchor 100%,R-PHO+GEM,A,Tughral Beg کی قبر,"Real tomb + boys' silhouettes lobbing stones (painted overlay, no faces)"
+S44,522.18,528.15,5.97,08:42.18,77,anchor 82%,GEM,B,دلّی کے تخت سے نیا لشکر,"Dust cloud on horizon, standards"
+S45,528.15,534.64,6.49,08:48.15,78,anchor 86%,ARC,A,Akbar … Khan-i-Khanan,"Akbarnama-style army with elephants, cannons (public-domain miniature)"
+S46,534.64,545.48,10.84,08:54.64,79,anchor 81%,GEM/ARC,A,Jani Beg ہتھیار ڈال دیتا ہے,Surrender in a tent (figures from behind)
+S47,545.48,559.66,14.18,09:05.48,80,est-snap,PLATE,—,23 جنوری 1601,Date card + Akbarnama PLATE
+S48,559.66,572.59,12.93,09:19.66,82,anchor 100%,R-PHO,A+B,نیلی اور سفید ٹائلیں,"Macro of Jani Beg tomb tiles, light sweep"
+S49,572.59,573.39,0.8,09:32.59,83,est-snap,R-PHO,slow zoom,Shurfa Khan 1638,Inscription close-up
+S50,573.39,582.48,9.09,09:33.39,83,est-snap,R-VID,push,Shah Jahan مسجد,"Shah Jahan Mosque, Thatta (real/drone)"
+S51,582.48,588.58,6.1,09:42.48,84,anchor 100%,R-PHO,wipe,چاروں بادشاہتیں,Four-tomb montage (one per dynasty) on the hill
+S52,588.58,601.13,12.55,09:48.58,85,est-snap,PLATE,zoom,1699 Hamilton,"PLATE: Hamilton p.116 ""very large and rich City"""
+S53,601.13,607.86,6.73,10:01.13,87,anchor 83%,R-VID stock,A,تین برس تک بارش نہیں ہوئی تھی,Cracked dry riverbed / cloudless sky (real stock)
+S54,607.86,624.22,16.36,10:07.86,88,anchor 75%,PLATE+R-PHO,—,وبا … اسّی ہزار,"PLATE: Hamilton ""above 80000""; Thatta empty street (real)"
+S55,624.22,631.81,7.59,10:24.22,90,est-snap,PLATE+MAP,B,Hughes 1840 / Postans 1843,PLATE Hughes p.86 + old map pointing to Karachi
+S56,631.81,645.74,13.93,10:31.81,91,est-snap,R-VID (Ep 2),A,Bhambore,**Reuse Ep 2 Bhambore footage** (same grade)
+S57,645.74,658.9,13.16,10:45.74,94,anchor 85%,R-VID,A,اکیس مزار … عرس,"Urns/lamps/flags, people (permission needed)"
+S58,658.9,662.2,3.3,10:58.90,96,est-snap,R-VID/R-PHO,A,نگران … مائی مکلی,Hands arranging flowers at Mai Makli tomb (no face)
+S59,662.2,663.0,0.8,11:02.20,97,anchor 80%,PLATE+R-VID,B rain,UNESCO … 2022,PLATE: UNESCO decision text; monsoon rain on tombs (stock)
+S60,663.0,681.08,18.08,11:03.00,97,anchor 100%,R-VID stock,B,تلواروں سے نہ مٹی,Slow wide of the hill under storm clouds
+S61,681.08,689.94,8.86,11:21.08,99,anchor 100%,R-VID,long pull,ایک ہی پہاڑی پر ساتھ ساتھ,Final tomb montage → single drone pull-back over entire necropolis
+S62,689.94,708.86,18.92,11:29.94,100,anchor 100%,design,—,آپ بتائیے,Comment question card (Urdu) + end screen 20 s

@@ -1,0 +1,28 @@
+# Alignment report
+- audio length: 11:48.86 · script sentences: 104 · script words: 2395
+- word match rate: 95%
+- sentences with <50% word match (check by ear): 1
+  - 03:52.82 [Q2] اِس پہاڑی کے نام کے پیچھے بھی کئی کہانیاں ہیں۔
+- scene warnings:
+  - S02: no reliable anchor, snapped to sentence 3 near scaled estimate
+  - S10: no reliable anchor, snapped to sentence 15 near scaled estimate
+  - S15: no reliable anchor, snapped to sentence 24 near scaled estimate
+  - S17: no reliable anchor, snapped to sentence 31 near scaled estimate
+  - S18: no reliable anchor, snapped to sentence 31 near scaled estimate
+  - S19: no reliable anchor, snapped to sentence 31 near scaled estimate
+  - S21: no reliable anchor, snapped to sentence 32 near scaled estimate
+  - S24: no reliable anchor, snapped to sentence 36 near scaled estimate
+  - S26: no reliable anchor, snapped to sentence 38 near scaled estimate
+  - S28: no reliable anchor, snapped to sentence 41 near scaled estimate
+  - S34: no reliable anchor, snapped to sentence 54 near scaled estimate
+  - S36: no reliable anchor, snapped to sentence 58 near scaled estimate
+  - S37: no reliable anchor, snapped to sentence 58 near scaled estimate
+  - S38: no reliable anchor, snapped to sentence 58 near scaled estimate
+  - S41: no reliable anchor, snapped to sentence 67 near scaled estimate
+  - S47: no reliable anchor, snapped to sentence 79 near scaled estimate
+  - S49: no reliable anchor, snapped to sentence 82 near scaled estimate
+  - S50: no reliable anchor, snapped to sentence 82 near scaled estimate
+  - S52: no reliable anchor, snapped to sentence 84 near scaled estimate
+  - S55: no reliable anchor, snapped to sentence 88 near scaled estimate
+  - S56: no reliable anchor, snapped to sentence 88 near scaled estimate
+  - S58: no reliable anchor, snapped to sentence 94 near scaled estimate
