@@ -40,7 +40,7 @@ Legend: **R-VID** real footage · **R-PHO** real photo · **PLATE** book/manuscr
 
 ### Q2 — Samma era (2:00–4:00)
 | S18 | 2:00 | جام نظام الدین کا نام | Thatta skyline painting, river + boats (Samma look) | GEM | A+B |
-| S19 | 2:12 | Wikipedia … Dawn | Two source cards (1495 / "fortified city") | design | — |
+| S19 | 2:12 | ویکیپیڈیا … ڈان … رورٹی | Source cards (1495 / "fortified city") + PLATE: Cousens note quoting Raverty on the name "Thathah" (find via OCR phrase "Raverty tells us") | design+PLATE | — |
 | S20 | 2:24 | کچھ کے علاقے سے راجپوت | Riders crossing dry land toward the Indus | GEM | A |
 | S21 | 2:34 | Armil … 1351 | Silhouette at court + date card 1351 (no gore) | GEM | B |
 | S22 | 2:46 | ایک مسجد کی بنیاد | The hill with a small mosque rising (painted) cross-dissolve to real hill | GEM→R-PHO | A |
@@ -66,7 +66,7 @@ Legend: **R-VID** real footage · **R-PHO** real photo · **PLATE** book/manuscr
 | S38 | 5:42 | دو سال بعد … مکہ | Second bier on camel (reuse S35 style, different framing) | GEM | A |
 | S39 | 5:52 | سمندر سے آتی ہے | Horizon of ships (16th-c. carracks/galleys), painted sea | ARC/GEM | **C candidate** |
 | S40 | 6:04 | پرتگالی کون تھے | Goa-harbour feel: ships, cannon, crosses on sails | ARC/GEM | A |
-| S41 | 6:18 | Couto … آٹھ ہزار | PLATE: Cousens p.? quoting Couto; text only, no gore | PLATE | zoom |
+| S41 | 6:18 | Couto … آٹھ ہزار | PLATE: Cousens, *Antiquities of Sind*, Outline of History (p.35 per his index): 700 men / Pedro Barreto Rolim / expenses refused / "above 8,000"; text only, no gore | PLATE | zoom |
 | S42 | 6:28 | Isa Khan the Second | Real tomb (largest-looking building), drone orbit | R-VID | orbit |
 | S43 | 6:42 | Tughral Beg کی قبر | Real tomb + boys' silhouettes lobbing stones (painted overlay, no faces) | R-PHO+GEM | A |
 | S44 | 6:56 | دلّی کے تخت سے نیا لشکر | Dust cloud on horizon, standards | GEM | B |
@@ -82,7 +82,7 @@ Legend: **R-VID** real footage · **R-PHO** real photo · **PLATE** book/manuscr
 
 ### Q6 — fall of the living city (≈8:20–9:20)
 | S52 | 8:22 | 1699 Hamilton | PLATE: Hamilton p.116 "very large and rich City" | PLATE | zoom |
-| S53 | 8:34 | تین برس … بارش نہیں | Cracked dry riverbed / cloudless sky (real stock) | R-VID stock | A |
+| S53 | 8:34 | تین برس تک بارش نہیں ہوئی تھی | Cracked dry riverbed / cloudless sky (real stock) | R-VID stock | A |
 | S54 | 8:46 | وبا … اسّی ہزار | PLATE: Hamilton "above 80000"; Thatta empty street (real) | PLATE+R-PHO | — |
 | S55 | 8:58 | Hughes 1840 / Postans 1843 | PLATE Hughes p.86 + old map pointing to Karachi | PLATE+MAP | B |
 | S56 | 9:10 | Bhambore | **Reuse Ep 2 Bhambore footage** (same grade) | R-VID (Ep 2) | A |

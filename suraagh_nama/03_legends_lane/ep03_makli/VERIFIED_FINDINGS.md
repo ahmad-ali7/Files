@@ -44,3 +44,12 @@ Verification: each item re-read in context and checked against a second scan/sou
 
 ## DROPPED
 A3, C2, C7, C8, river-shift date, Isa's death year, Mahakali, Pir Murad veil, Pir Patho/Saami stone, Kalich Beg's "Nurain" tomb claim, ladies' enclosure 1557, "identical to Gujarat", chipped images, urs number, Hindu attendance, Nadir Shah destroyed Thatta, 1335, 40,000 weavers, 400 colleges, 1391 mosque, 1555 sack, "largest in the world".
+
+---
+## Source re-check, Dec 2026 (OCR text of the scans, not page images)
+- **A2 CONFIRMED (Cousens 1929):** "Kennedy, who wrote of these ruins, calls it a vast cemetery of six square miles, which contained, at a rude guess, not less than a million tombs." Kennedy not identified.
+- **E1 CONFIRMED (Cousens, Mirza Tugral Beg's pavilion, Plate LV):** "Small boys have been in the habit of throwing stones at this tomb by way of showing their displeasure at the occupant, and a great heap of stones was recently removed from it." Cousens adds a similar practice at "the tomb of Absalom at Jerusalem". Tugral Beg died 1586 (Cousens).
+- **D2 CONFIRMED but ORDER CORRECTED (Hamilton 1744 ed., "Anno 1699"):** "For three Years before I came there, no Rain had fallen, which caused a severe Plague … in the City only, above 80000 died of it … and above one Half of the City was deserted and left empty." The drought/plague came **before** his visit (script v5 had it after: fixed in v6).
+- **C5 UPGRADED (Cousens, Outline of History of Sind, p.35 per index):** About 1555 the Mirza (Isa Khan) sent an embassy to the Portuguese at Bassein for help against Sultan Mahmud of Bakhar; 700 men under Pedro Barreto Rolim; on arrival no longer needed; the governor of Thathah, Isa Khan being away, refused their expenses; "exasperated … finding the city unprotected … the Portuguese fell upon it and sacked it"; "killed above 8,000 persons". Cousens elsewhere says sacked "in 1556"; other sources (Wikipedia) say early 1557. Use "1556 or 1557".
+- **New (B-series):** Cousens, citing Raverty: the name "Thathah" as a city/fortified town is not found in any history before Ziauddin Barani (Firoz Shah's reign). Cousens also says it was "probably not fortified until after" the Portuguese sack. Isa Khan died 1572, buried on Makli hill (Cousens).
+- **STILL OPEN:** origin of Arghuns/Tarkhans (not checked); Dr. name for the 125,000 figure not needed (script credits Dawn only); Cousens/Hamilton page images not eyeballed (text confirmed).
