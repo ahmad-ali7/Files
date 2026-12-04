@@ -3,10 +3,10 @@
 ## Framing rule (same discipline as Ep 2)
 Never say "largest", "lakhs of graves" or any single number as fact: **nobody has counted**. Legends (Mai Makli, the pilgrim crying "Makkah", Nuri–Tamachi) are traditions. Do not title or thumbnail anything the script cannot back.
 
-## Title — options (pick one)
+## Title — see "UPDATE v2" at the bottom first (Ahmad's year + rise-and-fall idea). Earlier options:
 | # | Title | Why |
 |---|---|---|
-| **A (recommended)** | `Woh Qabristan Jisay Kisi Ne Gina Nahi | Makli Necropolis, Thatta` | Curiosity gap = the core of the episode (the city of the dead nobody counted); claim-safe; English keywords for search (Makli Necropolis, Thatta); mirrors Ep 2 pattern (Roman Urdu | English). ~64 characters. |
+| A (previous pick) | `Woh Qabristan Jisay Kisi Ne Gina Nahi | Makli Necropolis, Thatta` | Curiosity gap = the core of the episode (the city of the dead nobody counted); claim-safe; English keywords for search (Makli Necropolis, Thatta); mirrors Ep 2 pattern (Roman Urdu | English). ~64 characters. |
 | B | `4 Badshahat, 1 Pahari: Makli Ka Raaz | City of the Dead` | Uses the four-dynasty hook; slightly less clear what "Makli" is to new viewers. |
 | C | `Jis Shehar Ke Liye 4 Badshah Lade, Woh Ujad Gaya | Makli & Thatta` | Story-first, strongest drama; longer (~66) and doesn't say "graveyard" in the first words. |
 Plan-sheet title (`Makli: Lakhon Qabron Ka Shehar…`) is **dropped**: "lakhon" is an unverified number, which contradicts the episode.
@@ -61,3 +61,48 @@ Makli, Makli Necropolis, Makli graveyard, Makli Thatta, Thatta, Thatta history, 
 
 ## Upload
 Follow `PRODUCTION_SYSTEM/templates/UPLOAD_GUIDE.md`. Unlisted first, publish only on Ahmad's word. Fill chapters from the final cut, credits from `ASSET_LOG.csv`, and Hindi captions as per channel rules.
+
+---
+## UPDATE v2 — Ahmad's idea: year + "rise and fall of Thatta" + "mysterious living city of the dead"
+
+### Year to use (must be checkable)
+- **1351** = Jam Unar enthroned, the Samma dynasty begins (Cousens, Hughes, Tuhfat-ul-Kiram; verified).
+- **1840** = Thatta down to about 12,000 people (Hughes, Gazetteer; "about 1840"). It marks decline, not the very end.
+- Do NOT use 1443 or any invented year; the founding date of Thatta is unknown, and the script says so.
+
+### Title options (YouTube cuts after ~70 characters on phones; hard limit 100)
+| # | Title | Chars | Note |
+|---|---|---|---|
+| **1 (recommended)** | `Thatta Ka Urooj o Zawal (1351–1840) | Makli: Murdon Ka Zinda Shehar` | ~68 | Year range = checkable promise; "Urooj o Zawal" = story shape; "Murdon Ka Zinda Shehar" = the mystery. Pure Roman Urdu: fine for the Urdu audience. |
+| 2 | `Thatta Rise & Fall (1351–1840) | Mysterious City of the Dead, Makli` | ~66 | Best for English search ("Makli", "city of the dead", "Thatta"); less emotional. |
+| 3 | `1351 Se 1840: Thatta Ka Urooj o Zawal aur Makli Ka Raaz` | ~56 | Shortest; year first; "Raaz" = mystery. |
+Recommendation: **#1**, with English keywords carried by the description, tags and the thumbnail alt text. If you want maximum search reach, use #2.
+Note: this title no longer carries the "nobody counted" hook; that hook moves to the **thumbnail** and the first 30 s of the video.
+
+### Thumbnail v2 — "The city that vanished / the graveyard that lives" (split composition)
+**What the viewer should understand in 1 second:** two halves, same place, two times. Left = alive and glorious, right = empty but still glowing. A year range tells them it is history; one hot word makes them ask "how?".
+
+**Layout (1280×720)**
+- **Left half (≈45%): THATTA 1351** — warm amber painted city at its height: sandstone walls, a Samma-era mosque, boats on the Indus, tiny crowds. Bright, busy, golden.
+- **Right half (≈55%): MAKLI today** — real photo (licensed) or painted: endless tombs and chhatris on the hill at blue-violet dusk, a single lamp glowing at one shrine, tiny figure from behind. Cool, quiet.
+- **Centre seam:** a slanted glowing crack/light line where the warm side fades into cool ("time cut"). The painted city dissolves into dust toward the seam.
+- **Top banner (largest text, white with dark outline): `1351 ← → 1840`** or the Urdu numerals-style range; numbers pull the eye and promise a timeline.
+- **Left label (warm colour, medium):** **ٹھٹھہ: مٹ گیا**
+- **Right label (cool colour, medium):** **مکلی: آج بھی زندہ**
+- **Bottom line (small, one line):** **چار بادشاہتیں، ایک پہاڑی**
+- **Keep bottom-right empty** (duration badge). No channel name.
+
+**Text variants to A/B test (max 3–4 words per label, readable at 168×94):**
+| Variant | Top | Left/Right or main | Bottom |
+|---|---|---|---|
+| **T1 contrast (recommended)** | 1351 → 1840 | ٹھٹھہ: مٹ گیا · مکلی: آج بھی زندہ | چار بادشاہتیں، ایک پہاڑی |
+| T2 count mystery | (none) | کتنی قبریں؟ | کوئی نہیں جانتا |
+| T3 question | 1351 → 1840 | شہر مٹا، قبرستان کیوں نہیں؟ | مکلی کا راز |
+Why T1: it states the whole story as a visible contradiction (curiosity gap), shows the time span, uses warm-vs-cool contrast (the strongest focal-contrast pattern), and every claim is in the script (Thatta shrank, Makli still has shrines and an annual urs).
+Rules: ≤ 3 text blocks; Nastaliq font added locally; outline + subtle shadow for legibility; faces avoided (no real king); keep to 2 dominant colours (amber + indigo).
+
+**Gemini prompts (two images, composite locally; no text in images)**
+- *Left (Thatta at height):* "Painted miniature-influenced panorama of a wealthy 15th-century river city on the Indus at golden afternoon: sandstone-yellow walls and gates, a domed mosque, flat-roofed brick houses, wooden boats with triangular sails at a busy quay, camel caravans, tiny crowds, warm dust haze, rich amber palette, strong depth, no text, no faces, right edge fading into dust and empty haze."
+- *Right (Makli, fallback if no licensed photo):* "Painted cinematic landscape of a vast hill plateau covered to the horizon with sandstone tombs, domes and open pillared chhatris at blue-violet dusk, one small warm lamp glowing at a shrine, a tiny robed figure seen from behind, quiet and mysterious, cool indigo palette with a faint amber horizon, soft grain, clear sky area for text, no text, no faces, no modern objects. Left edge in soft mist."
+- Composite order: left image + right image → slanted seam → dust/light overlay → text.
+**Process:** make T1 and T2 in the same composition; test both. Check at 168×94 and TV size before lock.
