@@ -22,3 +22,9 @@ Ep 2 already teases Makli ("لاکھوں قبریں" wording flagged: 125k is ~1
 - Noori/Tamachi: Bhittai's Sur Kamod names a "Samo prince" Tamachi and a fisher girl of Kinjhar lake (Shackle 2018); poem gives no date, no Thatta/Makli. Burton 1851 + Cousens: Tamachi built the Makli mosque on Hammad's order; Burton: his palace ruins at Kinjhar, marriage to a fisherman's daughter. Same ruler = probable but TRADITION. Noori's existence unverified. Dawn/Friday Times 2024 putting Noori's grave at Makli beside "Jam Nizamuddin" looks like a conflation (Nizamuddin is 15th c., a different man). Popular belief: grave on an island in Keenjhar.
 - On-screen tradition items: Noori and Tamachi; two origins of the name Makli; Makdum Nuh/Ali Shirazi prayer turns the Thatta mosque toward Mecca (Kincaid 1925); Pir Murad's veil / Pir Patho turns sorcerer Saami to stone (Dawn 2016). Makli urs of Abdullah Shah Ashabi: 3 days, Hindus attend (dates snippet only).
 - Gaps: Sorley (login-gated), Schimmel, Brohi, Makli Nama; no Thatta/Makli proverb; Tamachi's tomb location.
+
+## 2026-12 — script locked at v6; local-session package written
+- `SCRIPT_v6_READ.md` = reading text (Ahmad: "perfect"). v6 only adds the گِنا fix. Versions v1–v5 are drafts (do not read).
+- `VO_ELEVENLABS.md`: 25 parts, years as digits, names Latin, glossary + 30-second test (if the voice reads digits in English, revert years to Urdu words).
+- `BUILD_SPEC.md` (62 scenes, voice-anchored), `ASSET_SOURCING.md` (licences, shot list, permission message), `DYNASTY_VISUAL_BIBLE.md` (look + Gemini prompts), `SOUND_DESIGN.md` (music/SFX, cue sheet, mixing, sync QC).
+- Open before airing: Portuguese motive vs Couto/Cousens; Arghun/Tarkhan origin; page-image checks (A2 Kennedy, D2 Hamilton, E1 stoning); drone/footage permissions; Earth Studio terms.

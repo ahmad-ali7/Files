@@ -5,7 +5,7 @@ Urdu YouTube channel: Pakistan's legends/mysteries + their REAL places + checkab
 ## Status
 - Ep 1 Saiful Malook: LIVE. K2 porter video: LIVE (handoff archived).
 - Ep 2 Sassi-Punnu: script LOCKED, local session building visuals. See `03_legends_lane/ep02_sassi_punnu/STATE.md`. Its ending teases Makli as the next story.
-- Ep 3 = MAKLI (committed by the Ep 2 teaser). Research v1: `03_legends_lane/ep03_makli/RESEARCH.md`.
+- Ep 3 = MAKLI: script LOCKED v6; local-session package ready. Start at `03_legends_lane/ep03_makli/BUILD_SPEC.md` (see `STATE.md`).
 - Parked, unassigned: `ranikot_research/`, `ep04_pichal_pairi/` (research v1 only).
 
 ## Source of truth (read only what the task needs)
