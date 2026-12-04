@@ -30,6 +30,27 @@ Locked title: `1351 The Rise and Fall of Thatta Sindh | Living Dead city Makli`.
 **Variations:** (a) deeper indigo, (b) more mist, (c) closer foreground graves, (d) tomb silhouette larger at right. Generate 6, keep 2.
 **Fix-up edits:** "Keep the tombs, but add mist between rows." · "Make the sky darker and cooler, keep the amber horizon line thin." · "Remove any text or signs." · "Make the dome shape rounder / flatter like the reference."
 
+
+## PHASE 2 — Mode C (Ahmad's Wikipedia/Commons photos → analyse, then compose a simpler Makli plate)
+Use this when you have several real Makli photos (attach 4–8 in ONE chat so Gemini sees them together). Two prompts, sent one after the other in the same chat.
+
+**Step 1: analysis (do not generate yet)**
+> I am attaching real photographs of the Makli Necropolis in Sindh, Pakistan. Do not generate any image yet. Study every photo and give me a numbered **inventory of the exact architectural and landscape elements** you can see, as a reference list I can reuse: for each element give (a) which photo(s) it appears in, (b) its shape and proportions (dome profile: round, flattened or ribbed; square base height vs dome height; number of pillars and arches on chhatris; roof type), (c) the stone colour and surface (honey/yellow sandstone, weathering, brick, tile fragments), (d) carving style (geometric, floral, honeycomb capitals, calligraphy bands), (e) the ground (dry plateau, scrub, gravel, small graves), (f) the horizon and sky in each photo. Then list the **five most photogenic, most recognisable elements** to feature in one wide image, and the elements that look generic and can be dropped. Keep it factual: describe only what is visible; if something is unclear, say so.
+
+**Step 2: composition (simpler photo, exact elements)**
+> Using ONLY the elements from your inventory and reproducing them exactly as in my photos (same dome profiles, same pillar counts, same stone colour, same carving, same weathering), create one simplified, clean 16:9 photorealistic image (2560×1440) of the Makli Necropolis at blue-violet dusk. Composition: horizon at exactly 55% of the frame height. **Foreground:** a few plain low graves and dry ground at lower-left with one tiny robed figure seen from behind. **Midground:** two or three of the most recognisable tombs from the inventory, placed at different distances so they overlap in depth (one large domed mausoleum at the right third, one open pillared chhatri at the left third, one smaller tomb between them), plus a low brick enclosure wall. **Background:** rows of smaller tombs fading into thin mist to the horizon (repeat the same shapes, do not invent new styles). One small warm lamp glowing at a shrine in the midground. Deep indigo sky with a thin amber glow at the horizon, cool light from the right, long soft shadows, subtle film grain. Do not add any structure that is not in my photos. No text, no watermark, no modern objects, no wires, no vehicles, no identifiable faces. Keep the lower-right 15% dark and simple, the top 30% clean dusk sky, and let the extreme left 15% fade into soft cool mist.
+
+**Step 3: tighten (edit prompts, one at a time)**
+- "Compare the dome in the centre with Photo 2: make its profile match exactly."
+- "The chhatri has the wrong number of pillars; match Photo 4 (count them)."
+- "Remove any element that does not appear in my photos."
+- "Make it simpler: fewer tombs in the background, more empty space and mist."
+- "Match the stone colour to Photo 1."
+**Reject** any result where the arches melt, domes duplicate, or carving looks like random pattern; regenerate from Step 2.
+
+**Photo rules (Wikipedia/Commons):** each Commons file has its own licence. CC0/public-domain is free; CC BY / CC BY-SA need credit (and BY-SA can require share-alike for adaptations, which is a risk for a composite: prefer CC0/PD or ask the author). Put the file name, author and licence in `ASSET_LOG.csv` and credit them in the video description. Prefer 4–6 photos from 2–3 different authors so the result is a new composition, not a copy of any one photo.
+**If you paste the photos into this cloud chat**, I can write the exact inventory myself and tailor Step 2 to those tombs (which tomb is which, what to feature).
+
 ## PHASE 3 — Mix + text
 ### 3a. Blend (two ways; try A first)
 **A. Local composite (most control):** Photopea / Photoshop / Affinity / Krita.
