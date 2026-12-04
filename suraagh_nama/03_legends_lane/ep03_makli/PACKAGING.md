@@ -1,4 +1,8 @@
-# Ep 3 — Makli — PACKAGING (title, thumbnail, description, tags) — PROPOSAL for Ahmad's pick
+# Ep 3 — Makli — PACKAGING (title, thumbnail, description, tags)
+
+## ✅ TITLE LOCKED (Ahmad): `1351 The Rise and Fall of Thatta Sindh | Living Dead city Makli`
+The description opening, tags and chapters below are written around it; the older title options are kept only as history. Thumbnail: concept T1 (split Thatta/Makli), mockup `thumbnail_mockup_T1.png` (placeholder art + system Nastaliq font; final art from Gemini/licensed photo).
+
 
 ## Framing rule (same discipline as Ep 2)
 Never say "largest", "lakhs of graves" or any single number as fact: **nobody has counted**. Legends (Mai Makli, the pilgrim crying "Makkah", Nuri–Tamachi) are traditions. Do not title or thumbnail anything the script cannot back.
