@@ -73,6 +73,30 @@ Font: Noto Nastaliq Urdu Bold (or your Nastaliq); numerals: Anton (or a heavy co
 | Bottom | چار بادشاہتیں، ایک پہاڑی | x 170–760, y ≈ 655–700 | ~42 px | white |
 Rules: ≤ 3 text blocks · keep bottom-right 220×90 px empty (duration badge) · Nastaliq has tall ascenders: allow 1.9 line-height so it doesn't clip · test contrast over the busiest background.
 
+
+## PHASE 3 — Gemini prompts (mix the two images, then text)
+Attach BOTH finished images (Thatta = left plate, Makli = right plate) in one chat. Send 3A first, check, then 3B. Gemini often garbles Urdu (Nastaliq) letters, so after 3B check every letter; if anything is wrong use the local-text fallback below.
+
+**3A: mix (no text)**
+> Merge the two attached images into ONE seamless 16:9 image (2560×1440). Use the warm golden Thatta image for the left side and the cool blue-violet Makli image for the right side, joined along a slanted seam running from the top at about x=52% down to the bottom at about x=46%. At the seam the warm city dissolves into dusty haze and cool mist, as if time is passing from left to right, and a thin pale-gold line of light follows the seam. Keep both scenes exactly as they are: do not redraw or change any building, tomb, boat or person. Keep one continuous horizon at exactly 55% of the frame height. Match grain and contrast between the two halves, but keep warm light on the left and cool light on the right. A few golden dust particles drift from left to right across the seam. No text, no letters, no numbers, no watermark, no new objects. Keep the lower-right 15% dark and simple and the top 30% clean sky.
+
+**3B: add the text (only after 3A looks right)**
+> Using the merged image exactly as it is, add the following text, large and clean, in white with a thick black outline and a soft dark shadow so it stays readable at tiny sizes. Do not change anything else in the image.
+> 1. **Top centre**, very large, bold condensed sans-serif numerals: `1351 → 1840` (the arrow in gold, #FFD45A), spanning about 40% of the image width, in the top 20% of the frame.
+> 2. **Left side**, mid-height, medium-large, Urdu Nastaliq calligraphy, warm cream colour (#FFE2A0): `ٹھٹھہ: مٹ گیا`
+> 3. **Right side**, mid-height, same size, Urdu Nastaliq calligraphy, ice-blue colour (#BFE6FF): `مکلی: آج بھی زندہ`
+> 4. **Bottom-left to centre**, smaller, white, Urdu Nastaliq: `چار بادشاہتیں، ایک پہاڑی`
+> Write the Urdu exactly as given, letter for letter, right-to-left, with correct joining and dots; do not translate or change any word. Leave the bottom-right corner (about 220×90 px at 1280×720) completely empty. Do not add any other text, logo or watermark. Keep line spacing generous so the Nastaliq tails do not clip.
+
+**3C: fix wrong text (repeat until exact)**
+- "The Urdu in label 2 has a wrong letter. It must read exactly: ٹھٹھہ: مٹ گیا. Correct only that label."
+- "Label 3 must read exactly: مکلی: آج بھی زندہ. Correct only that label."
+- "Make all text larger and thicker so it is readable at 168×94 pixels."
+- "The year range must read exactly 1351 → 1840 (digits 1, 3, 5, 1, arrow, 1, 8, 4, 0)."
+
+**Fallback (recommended for the FINAL file):** ask Gemini only for 3A, then add the text locally (Noto Nastaliq Urdu Bold + Anton, positions in the table above). Local text is always spelled correctly and sharper. Use Gemini's text only as a layout reference.
+**Final checks:** spell every Urdu word aloud against the script; confirm numerals; confirm bottom-right empty; view at 168×94; save as PNG 1280×720 (under 2 MB for YouTube).
+
 ## QC checklist (before locking)
 1. Horizons match and the seam looks like one world (not two stickers). 2. Light direction consistent: warm from left, cool from right. 3. Tombs/domes look like real Makli (compare with 3 real photos), no melted arches or extra domes. 4. Thatta has no 17th-century elements (no blue tiles, no Shah Jahan-style mosque). 5. No text/logos/watermark artefacts. 6. No faces. 7. At **168×94** the year range and both labels are readable. 8. Phone and TV preview check. 9. Make the T2 variant (`کتنی قبریں؟ / کوئی نہیں جانتا`) on the same plate for A/B. 10. Log prompts and chosen variants in `ASSET_LOG.csv`.
 
