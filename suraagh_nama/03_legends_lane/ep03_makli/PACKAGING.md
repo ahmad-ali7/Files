@@ -27,37 +27,47 @@ Spelling note: "Gina" = counted (see the pronunciation fix in the script). Check
 ### Gemini prompt (fallback; 3 variations, keep best + _alt)
 "A wide cinematic painted landscape in 16:9. A vast hill plateau covered to the horizon with hundreds of sandstone tombs, domes and open pillared chhatris in warm yellow stone, receding in layers under a huge glowing golden-dusk sky with a few long clouds, a faint river plain far behind. In the lower-left foreground a single small figure in a long robe and turban seen from behind, standing among the tombs, looking out. Quiet, mysterious, awe-inspiring mood; painterly miniature-influenced style with soft grain; strong depth and a clear, uncluttered sky area in the upper third for text. No text, no letters, no logos, no faces, no modern objects. Keep the lower-right corner empty and dark."
 
-## Description (Roman Urdu as Ep 1–2; chapter times filled after the HD cut — **do not upload with 00:00 placeholders**)
-Makli Necropolis (Thatta, Sindh) ke qabristan mein kitni qabrein hain? Is video mein hum Makli ki asli tareekh aur riwayatein sunate hain: Samma, Arghun, Tarkhan aur Mughal, chaar badshahaton ki kahani, jinhon ne Thatta ke liye ek doosre ko mitaya, aur jin ke maqbare aaj ek hi pahari par saath saath hain. Jam Nizamuddin ka adhoora maqbara, Mirza Isa Khan Tarkhan, Jani Beg ki neeli safaid tiles, Mai Makli ki riwayat, Keenjhar ki Noori aur Jam Tamachi ki dastan, aur Shah Abdul Latif Bhittai ka zikr, sab ek hi kahani mein.
+## ✅ DESCRIPTION (final; paste as is, then fill chapters and credits)
+First 3 lines = broad keyword lines (search coverage for Makli / Thatta spellings / dynasties / folk dastans / Sindh). Then the real description. Hashtags at the end (YouTube shows the first 3 above the title: #Makli #Thatta #SindhHistory).
 
-مکلی کا قبرستان، ٹھٹھہ کی تاریخ، سمہ، ارغون، ترخان اور مغل خاندان، جام نظام الدین، مرزا عیسیٰ خان ترخان، جانی بیگ، مائی مکلی کی روایت، کینجھر کی نوری اور جام تماچی کی داستان، اور سندھ کے مقبرے — وہ شہر جسے کسی نے گِنا نہیں۔
+```
+Makli, Makli Necropolis, Makli Hill, Makli graveyard, Makli qabristan, مکلی قبرستان, Thatta, Thatha, Thattha, Tatta, Thata, ٹھٹھہ, ٹھٹہ, Thatta Sindh, Thatta history, rise and fall of Thatta, Jamia Masjid Thatta, Shah Jahan Mosque Thatta, UNESCO World Heritage Site Pakistan, Pakistan heritage, Sindh tourism, Karachi to Thatta
+Samma dynasty, Sammah, Arghun dynasty, Arghoon, Tarkhan dynasty, Mughal rule in Sindh, Jam Nizamuddin, Jam Unar, Jam Tamachi, Mirza Isa Khan Tarkhan, Mirza Jani Beg, Isa Khan tomb, Jani Beg tomb, Mai Makli, Henry Cousens, Sindh history, Tareekh e Sindh, Sindh ka qabristan, Indus River, Indus Valley, Sindhi culture, Sindhi history in Urdu
+Sindhi folk tales, Sindhi dastan, Sindhi lok kahani, Noori Jam Tamachi, Keenjhar Lake legend, Sassi Punnu, Bhambore, Shah Abdul Latif Bhittai, Shah Jo Risalo, Sur Kamod, Pakistan legends, Pakistan mysteries, city of the dead, necropolis, Urdu documentary, Pakistan history Urdu, historical places Pakistan, Suraagh Nama
 
-English: Makli Necropolis history | Thatta Sindh | Samma, Arghun, Tarkhan and Mughal dynasties | Jam Nizamuddin tomb | Mai Makli | Keenjhar Lake legend | UNESCO World Heritage Pakistan | Henry Cousens 1929.
+Makli ke qabristan mein kitni qabrein hain? Kisi ne aaj tak nahi ginti ki. Is video mein hum 1351 se 1840 tak Thatta ka urooj o zawal sunate hain: Samma, Arghun, Tarkhan aur Mughal, chaar badshahatein jinhon ne ek doosre ko mitaya, aur jin ke maqbare aaj ek hi pahari par saath saath hain. Jis shehar ke liye woh lade, woh ujad gaya, aur jahan unhein dafnaya gaya, woh Makli aaj bhi aabad hai.
+
+مکلی کا قبرستان کتنا بڑا ہے، اور اس کی قبروں کی گنتی آج تک کسی نے کیوں نہیں کی؟ ٹھٹھہ کا عروج و زوال، سمہ، ارغون، ترخان اور مغل خاندان، اور وہ شہر جو مٹ گیا مگر اس کا قبرستان آج بھی زندہ ہے۔
 
 IS VIDEO MEIN:
-- Makli mein kitni qabrein hain? Teen andaaze, aur ek sawal: kisi ne gina kyun nahi
-- Qabristan ki shuruat: Jam Tamachi ki masjid aur Shaikh Hammad
-- "Makli" naam kahan se aaya: teen riwayatein (Mai Makli, "Makkah", aur Firoz Shah ki chronicle ki gumnam nek aurat)
-- Chaar badshahatein: Samma, Arghun, Tarkhan, Mughal, kisne kisko hataya
-- Makkah ki taraf gaye tabut: Shah Beg aur Shah Husain
-- Portugaliyon ka Thatta par hamla (Cousens ke mutabiq)
-- Adhoora gumbad, patthar maarna, neeli tiles: maqbaron ki kahani
-- Thatta ujad kyun gaya: Hamilton ki wabaa, Karachi ki taraf tijarat
-- Aaj ka Makli: 21 mazar, urs, aur baarish ka khatra (UNESCO)
+- Makli mein kitni qabrein? Teen andaaze (Dawn 2017, UNESCO, Heritage Foundation) aur ek sawal: kisi ne gina kyun nahi
+- Thatta ki shuruat ka sawal: Jam Nizamuddin, Samma, aur Raverty ka zikr
+- Qabristan ki shuruat: Jam Tamachi ki masjid aur Shaikh Hammad (Cousens, Burton ke hawale se)
+- "Makli" naam kahan se aaya: "Makkah" ki riwayat, Mai Makli, aur Firoz Shah Tughlaq ki chronicle ki gumnam nek aurat
+- Jam Nizamuddin ka adhoora maqbara, aur Noori–Tamachi ki dastan (Shah Latif ka Sur Kamod)
+- Samma se Arghun tak: 1351 se 1520
+- Do tabut jo Makkah bheje gaye: Shah Beg aur Shah Husain (Mirza Kalich Beg ke mutabiq)
+- Portugaliyon ka Thatta par hamla (Cousens ke mutabiq, 1556 ya 1557)
+- Tarkhan aur Mughal daur: Isa Khan, Tughral Beg ki qabr par patthar, Jani Beg ki neeli safaid tiles
+- Thatta ujad kyun gaya: Hamilton ki wabaa, 1840 mein sirf 12 hazaar log, aur tijarat ka Karachi ki taraf jana
+- Aaj ka Makli: 21 mazar, annual urs, aur baarish ka khatra (UNESCO)
 
-CHAPTERS (times TBD from the final cut)
-00:00 Kitni qabrein? | 00:00 Qabristan ki shuruat | 00:00 Samma daur | 00:00 Arghun daur | 00:00 Tarkhan daur aur Portugaliyon | 00:00 Mughal daur | 00:00 Thatta ujad gaya | 00:00 Aaj ka Makli
+CHAPTERS (times TBD from the final cut — fill before upload)
+00:00 Kitni qabrein? | 00:00 Thatta aur Samma | 00:00 Qabristan ki shuruat aur "Makli" naam | 00:00 Arghun | 00:00 Tarkhan aur Portugali | 00:00 Mughal | 00:00 Thatta ujad gaya | 00:00 Aaj ka Makli
 
-KAHANI AUR SUBOOT: Jo likha hai aur jo riwayat hai, hum alag rakhte hain. Mai Makli, "Makkah" waali riwayat, aur Noori–Tamachi ki dastan riwayatein hain; qabron ki tadaad ka koi tasdeeq shuda shumaar maujood nahi.
+KAHANI AUR SUBOOT: Jo likha hai aur jo riwayat hai, hum alag rakhte hain. "Makkah" waali riwayat, Mai Makli, aur Noori–Tamachi ki dastan riwayatein hain. Qabron ki tadaad ka koi tasdeeq shuda shumaar maujood nahi, sirf andaaze hain.
 
-SOURCES: Henry Cousens, "The Antiquities of Sind" (1929); Alexander Hamilton, "A New Account of the East Indies" (1744 ed.); Hughes, "Gazetteer of Sind"; Postans, "Personal Observations on Sindh" (1843); Elliot & Dowson, "History of India as Told by Its Own Historians" vol. III ('Afif); Mirza Kalich Beg, "History of Sind"; Richard Burton, "Sindh and the Races That Inhabit the Valley of the Indus" (1851); Arab News (2019); Dawn (2017); UNESCO World Heritage Committee decisions. Footage and photo credits: [fill from ASSET_LOG.csv].
+SOURCES: Henry Cousens, "The Antiquities of Sind" (1929); Alexander Hamilton, "A New Account of the East Indies" (1744 ed., visit 1699); Hughes, "Gazetteer of Sind"; Postans, "Personal Observations on Sindh" (1843); Elliot & Dowson, "History of India as Told by Its Own Historians" vol. III (Shams Siraj Afif); Mirza Kalich Beg, "History of Sind"; Richard Burton, "Sindh and the Races That Inhabit the Valley of the Indus" (1851); Arab News (2019); Dawn (2017); UNESCO World Heritage Committee decisions. Photo and footage credits: [fill from ASSET_LOG.csv before upload].
 
 Pakistan ki kahaniyan aur unki asli jagahein dekhne ke liye Suraagh Nama ko subscribe karein.
-#Makli #MakliNecropolis #Thatta #SindhHistory #SuraaghNama #PakistanHeritage
+#Makli #Thatta #SindhHistory #MakliNecropolis #SuraaghNama
+```
 
-## Tags (see count below; limit 500)
-Makli, Makli Necropolis, Makli graveyard, Makli Thatta, Thatta, Thatta history, Sindh history, Sindh ka qabristan, Samma dynasty, Arghun dynasty, Tarkhan dynasty, Mughal Sindh, Jam Nizamuddin, Jam Tamachi, Mirza Isa Khan Tarkhan, Jani Beg, Isa Khan tomb, Mai Makli, Shah Jahan Mosque Thatta, Keenjhar Lake, Noori Jam Tamachi, Shah Abdul Latif Bhittai, UNESCO World Heritage Pakistan, Pakistan heritage, Urdu documentary, Pakistan history Urdu, Suraagh Nama, city of the dead
-(Spell-check variants against YouTube search suggestions before upload.)
+## ✅ TAGS (35 tags, 569 characters; limit 500)
+```
+Makli, Makli Necropolis, Makli graveyard, Makli Hill, Makli qabristan, Thatta, Thatha, Thattha, Tatta, Thatta history, Thatta Sindh, Rise and fall of Thatta, Sindh history, Tareekh e Sindh, Sindh ka qabristan, Samma dynasty, Arghun dynasty, Tarkhan dynasty, Mughal Sindh, Jam Nizamuddin, Jam Tamachi, Noori Jam Tamachi, Keenjhar Lake, Sassi Punnu, Shah Abdul Latif Bhittai, Bhambore, Shah Jahan Mosque Thatta, UNESCO World Heritage Pakistan, Pakistan heritage, Sindhi culture, Indus River history, city of the dead, Urdu documentary, Pakistan history Urdu, Suraagh Nama
+```
+(Check spelling variants against YouTube search suggestions before upload.)
 
 ## Pinned comment (first comment, from the channel)
 آپ نے مکلی دیکھا ہے؟ کون سا مقبرہ آپ کو سب سے زیادہ یاد ہے؟ اور آپ کے خیال میں ایک شہر اپنے رہنے والوں سے زندہ رہتا ہے یا اپنے مُردوں سے؟
